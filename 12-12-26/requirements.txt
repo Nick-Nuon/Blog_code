@@ -1,0 +1,5 @@
+# Python packages validated by the R12 B200 environment.
+torch==2.10.0+cu128
+triton==3.6.0
+cuda-python==12.9.4
+modal==1.3.2

@@ -1,0 +1,157 @@
+{
+  "started_utc": "2026-12-11T19:28:48.038714+00:00",
+  "method": "triton.testing.do_bench_cudagraph; return_mode=median",
+  "rep_ms": 100,
+  "seed": 106,
+  "software": {
+    "python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+    "torch": "2.14.1+cu130",
+    "torch_cuda": "13.0",
+    "triton": "3.8.0",
+    "cuda_python": "13.4.4",
+    "cuda_bindings": "13.4.4",
+    "runtime_image": "lmsysorg/sglang@sha256:7b11ae075455203aa663a4a291fc419553b99bba34680460ce8e7362fb8ce6e5",
+    "build_provenance": {
+      "mojo_aot_toolchain": "Mojo 1.2.0 (2016d0cd); CUDA 12.9 ptxas-blackwell",
+      "max": "26.7.0 (pixi.lock)",
+      "pixi_lock_sha256": "af5af0a7abfba5995171783859f2f5a265e30aa2e3114aa51a6545013a77aabf",
+      "execution_uses_mojo_or_max_runtime": false
+    },
+    "driver": "620.70.10"
+  },
+  "gpu": {
+    "name": "NVIDIA B200",
+    "capability": [
+      10,
+      0
+    ]
+  },
+  "cubin_sha256": {
+    "mojo_inline_ptx": "54c576333a9092a031ce4cbb2a72ccd163b6c9ba99715cf706e39ac234d86b41",
+    "mojo_masked_load": "01e78a19e5930331dc1808702ff93ae969f91c1169eb713c9c5e93cce1261f86",
+    "triton": "4ac16ae251a1d08914584419d25ccb2b36a400513af350bba3e5bcde9c8346d2"
+  },
+  "cases": [
+    {
+      "frames": 35,
+      "projection": "K",
+      "input_stride": [
+        21504,
+        128,
+        1
+      ],
+      "storage_offset": 7168,
+      "eager_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "cuda_graph_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "non_default_stream_ptrs": {
+        "triton": 178603088,
+        "mojo_inline_ptx": 179836640,
+        "mojo_masked_load": 179833472
+      },
+      "cuda_graph_median_ms": {
+        "triton": 0.508010746882512,
+        "mojo_inline_ptx": 0.456793947703278,
+        "mojo_masked_load": 0.6476051230835759
+      }
+    },
+    {
+      "frames": 35,
+      "projection": "V",
+      "input_stride": [
+        21504,
+        128,
+        1
+      ],
+      "storage_offset": 14336,
+      "eager_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "cuda_graph_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "non_default_stream_ptrs": {
+        "triton": 207167808,
+        "mojo_inline_ptx": 203056848,
+        "mojo_masked_load": 182683840
+      },
+      "cuda_graph_median_ms": {
+        "triton": 0.5083166433840383,
+        "mojo_inline_ptx": 0.4571701436548189,
+        "mojo_masked_load": 0.6476992438821232
+      }
+    },
+    {
+      "frames": 70,
+      "projection": "K",
+      "input_stride": [
+        21504,
+        128,
+        1
+      ],
+      "storage_offset": 7168,
+      "eager_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "cuda_graph_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "non_default_stream_ptrs": {
+        "triton": 186282480,
+        "mojo_inline_ptx": 199940416,
+        "mojo_masked_load": 188144800
+      },
+      "cuda_graph_median_ms": {
+        "triton": 0.9627272532536433,
+        "mojo_inline_ptx": 0.8814840401168418,
+        "mojo_masked_load": 1.2713107815036526
+      }
+    },
+    {
+      "frames": 70,
+      "projection": "V",
+      "input_stride": [
+        21504,
+        128,
+        1
+      ],
+      "storage_offset": 14336,
+      "eager_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "cuda_graph_bitwise_correct": {
+        "triton": true,
+        "mojo_inline_ptx": true,
+        "mojo_masked_load": true
+      },
+      "non_default_stream_ptrs": {
+        "triton": 201584816,
+        "mojo_inline_ptx": 202930640,
+        "mojo_masked_load": 201845856
+      },
+      "cuda_graph_median_ms": {
+        "triton": 0.9634018311133752,
+        "mojo_inline_ptx": 0.8823814392089844,
+        "mojo_masked_load": 1.2711734028605672
+      }
+    }
+  ],
+  "completed_utc": "2026-12-11T19:29:22.194699+00:00"
+}

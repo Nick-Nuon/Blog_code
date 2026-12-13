@@ -1,0 +1,6 @@
+ptxas-blackwell info    : 0 bytes gmem
+ptxas-blackwell info    : Compiling entry function 'mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe' for 'sm_100a'
+ptxas-blackwell info    : Function properties for mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe
+    152 bytes stack frame, 152 bytes spill stores, 152 bytes spill loads
+ptxas-blackwell info    : Used 128 registers, used 0 barriers, 152 bytes cumulative stack size
+ptxas-blackwell info    : Compile time = 80.162 ms

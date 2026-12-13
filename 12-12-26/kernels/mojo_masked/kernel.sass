@@ -1,0 +1,2359 @@
+	.target	sm_100a
+
+	.elftype	@"ET_EXEC"
+
+
+//--------------------- .debug_frame              --------------------------
+	.section	.debug_frame,"",@progbits
+.debug_frame:
+        /*0000*/ 	.byte	0xff, 0xff, 0xff, 0xff, 0x24, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0xff, 0xff, 0xff, 0xff
+        /*0010*/ 	.byte	0xff, 0xff, 0xff, 0xff, 0x03, 0x00, 0x04, 0x7c, 0xff, 0xff, 0xff, 0xff, 0x0f, 0x0c, 0x81, 0x80
+        /*0020*/ 	.byte	0x80, 0x28, 0x00, 0x08, 0xff, 0x81, 0x80, 0x28, 0x08, 0x81, 0x80, 0x80, 0x28, 0x00, 0x00, 0x00
+        /*0030*/ 	.byte	0xff, 0xff, 0xff, 0xff, 0x24, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00
+        /*0040*/ 	.byte	0x00, 0x00, 0x00, 0x00
+        /*0044*/ 	.dword	mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe
+        /*004c*/ 	.byte	0x00, 0x74, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x04, 0x24, 0x00, 0x00, 0x00, 0x0c, 0x81, 0x80
+        /*005c*/ 	.byte	0x80, 0x28, 0x00, 0x00
+
+
+//--------------------- .note.nv.tkinfo           --------------------------
+	.section	.note.nv.tkinfo,"",@"SHT_NOTE"
+	.sectionflags	@"SHF_NOTE_NV_TKINFO"
+	.tkinfo
+        /*0018*/ 	.word	0x00000081
+        /*0030*/ 	.string	""
+        /*0030*/ 	.string	"ptxas-blackwell"
+        /*0030*/ 	.string	"Cuda compilation tools, release 12.9, V12.9.86"
+        /*0030*/ 	.string	"Build cuda_12.9.r12.9/compiler.36037853_0"
+        /*0030*/ 	.string	"-v  -arch sm_100a "
+
+
+
+//--------------------- .note.nv.cuver            --------------------------
+	.section	.note.nv.cuver,"",@"SHT_NOTE"
+	.sectionflags	@"SHF_NOTE_NV_CUVER"
+        /*0018*/ 	.short	0x0001
+        /*001a*/ 	.short	0x0064
+        /*001c*/ 	.short	0x0001
+        /*001e*/ 	.short	0x0000
+        /*0020*/ 	.short	0x0001
+        /*0022*/ 	.short	0x0000
+
+
+//--------------------- .nv.info                  --------------------------
+	.section	.nv.info,"",@"SHT_CUDA_INFO"
+	.align	4
+
+
+	//----- nvinfo : EIATTR_REGCOUNT
+	.align		4
+        /*0000*/ 	.byte	0x04, 0x2f
+        /*0002*/ 	.short	(.L_1 - .L_0)
+	.align		4
+.L_0:
+        /*0004*/ 	.word	index@(mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe)
+        /*0008*/ 	.word	0x00000080
+
+
+	//----- nvinfo : EIATTR_FRAME_SIZE
+	.align		4
+.L_1:
+        /*000c*/ 	.byte	0x04, 0x11
+        /*000e*/ 	.short	(.L_3 - .L_2)
+	.align		4
+.L_2:
+        /*0010*/ 	.word	index@(mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe)
+        /*0014*/ 	.word	0x00000098
+
+
+	//----- nvinfo : EIATTR_MIN_STACK_SIZE
+	.align		4
+.L_3:
+        /*0018*/ 	.byte	0x04, 0x12
+        /*001a*/ 	.short	(.L_5 - .L_4)
+	.align		4
+.L_4:
+        /*001c*/ 	.word	index@(mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe)
+        /*0020*/ 	.word	0x00000098
+.L_5:
+
+
+//--------------------- .nv.info.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe --------------------------
+	.section	.nv.info.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe,"",@"SHT_CUDA_INFO"
+	.sectionflags	@""
+	.align	4
+
+
+	//----- nvinfo : EIATTR_CUDA_API_VERSION
+	.align		4
+        /*0000*/ 	.byte	0x04, 0x37
+        /*0002*/ 	.short	(.L_7 - .L_6)
+.L_6:
+        /*0004*/ 	.word	0x00000081
+
+
+	//----- nvinfo : EIATTR_KPARAM_INFO
+	.align		4
+.L_7:
+        /*0008*/ 	.byte	0x04, 0x17
+        /*000a*/ 	.short	(.L_9 - .L_8)
+.L_8:
+        /*000c*/ 	.word	0x00000000
+        /*0010*/ 	.short	0x0002
+        /*0012*/ 	.short	0x0010
+        /*0014*/ 	.byte	0x00, 0xf5, 0x21, 0x00
+
+
+	//----- nvinfo : EIATTR_KPARAM_INFO
+	.align		4
+.L_9:
+        /*0018*/ 	.byte	0x04, 0x17
+        /*001a*/ 	.short	(.L_11 - .L_10)
+.L_10:
+        /*001c*/ 	.word	0x00000000
+        /*0020*/ 	.short	0x0001
+        /*0022*/ 	.short	0x0008
+        /*0024*/ 	.byte	0x00, 0xf5, 0x21, 0x00
+
+
+	//----- nvinfo : EIATTR_KPARAM_INFO
+	.align		4
+.L_11:
+        /*0028*/ 	.byte	0x04, 0x17
+        /*002a*/ 	.short	(.L_13 - .L_12)
+.L_12:
+        /*002c*/ 	.word	0x00000000
+        /*0030*/ 	.short	0x0000
+        /*0032*/ 	.short	0x0000
+        /*0034*/ 	.byte	0x00, 0xf5, 0x21, 0x00
+
+
+	//----- nvinfo : EIATTR_SPARSE_MMA_MASK
+	.align		4
+.L_13:
+        /*0038*/ 	.byte	0x03, 0x50
+        /*003a*/ 	.short	0x0000
+
+
+	//----- nvinfo : EIATTR_MAXREG_COUNT
+	.align		4
+        /*003c*/ 	.byte	0x03, 0x1b
+        /*003e*/ 	.short	0x0080
+
+
+	//----- nvinfo : EIATTR_ANNOTATIONS
+	.align		4
+        /*0040*/ 	.byte	0x04, 0x55
+        /*0042*/ 	.short	(.L_15 - .L_14)
+
+
+	//   ....[0]....
+.L_14:
+        /*0044*/ 	.word	0x00000001
+        /*0048*/ 	.word	.L_x_1@srel
+        /*004c*/ 	.word	0x00000001
+        /*0050*/ 	.word	.L_x_2@srel
+        /*0054*/ 	.word	0x00000001
+        /*0058*/ 	.word	.L_x_3@srel
+        /*005c*/ 	.word	0x00000001
+        /*0060*/ 	.word	.L_x_4@srel
+        /*0064*/ 	.word	0x00000001
+        /*0068*/ 	.word	.L_x_5@srel
+        /*006c*/ 	.word	0x00000001
+        /*0070*/ 	.word	.L_x_6@srel
+        /*0074*/ 	.word	0x00000001
+        /*0078*/ 	.word	.L_x_7@srel
+        /*007c*/ 	.word	0x00000001
+        /*0080*/ 	.word	.L_x_8@srel
+        /*0084*/ 	.word	0x00000001
+        /*0088*/ 	.word	.L_x_9@srel
+        /*008c*/ 	.word	0x00000001
+        /*0090*/ 	.word	.L_x_10@srel
+        /*0094*/ 	.word	0x00000001
+        /*0098*/ 	.word	.L_x_11@srel
+        /*009c*/ 	.word	0x00000001
+        /*00a0*/ 	.word	.L_x_12@srel
+        /*00a4*/ 	.word	0x00000001
+        /*00a8*/ 	.word	.L_x_13@srel
+        /*00ac*/ 	.word	0x00000001
+        /*00b0*/ 	.word	.L_x_14@srel
+        /*00b4*/ 	.word	0x00000001
+        /*00b8*/ 	.word	.L_x_15@srel
+        /*00bc*/ 	.word	0x00000001
+        /*00c0*/ 	.word	.L_x_16@srel
+        /*00c4*/ 	.word	0x00000001
+        /*00c8*/ 	.word	.L_x_17@srel
+        /*00cc*/ 	.word	0x00000001
+        /*00d0*/ 	.word	.L_x_18@srel
+        /*00d4*/ 	.word	0x00000001
+        /*00d8*/ 	.word	.L_x_19@srel
+        /*00dc*/ 	.word	0x00000001
+        /*00e0*/ 	.word	.L_x_20@srel
+        /*00e4*/ 	.word	0x00000001
+        /*00e8*/ 	.word	.L_x_21@srel
+        /*00ec*/ 	.word	0x00000001
+        /*00f0*/ 	.word	.L_x_22@srel
+        /*00f4*/ 	.word	0x00000001
+        /*00f8*/ 	.word	.L_x_23@srel
+        /*00fc*/ 	.word	0x00000001
+        /*0100*/ 	.word	.L_x_24@srel
+        /*0104*/ 	.word	0x00000001
+        /*0108*/ 	.word	.L_x_25@srel
+        /*010c*/ 	.word	0x00000001
+        /*0110*/ 	.word	.L_x_26@srel
+        /*0114*/ 	.word	0x00000001
+        /*0118*/ 	.word	.L_x_27@srel
+        /*011c*/ 	.word	0x00000001
+        /*0120*/ 	.word	.L_x_28@srel
+        /*0124*/ 	.word	0x00000001
+        /*0128*/ 	.word	.L_x_29@srel
+        /*012c*/ 	.word	0x00000001
+        /*0130*/ 	.word	.L_x_30@srel
+        /*0134*/ 	.word	0x00000001
+        /*0138*/ 	.word	.L_x_31@srel
+        /*013c*/ 	.word	0x00000001
+        /*0140*/ 	.word	.L_x_32@srel
+        /*0144*/ 	.word	0x00000001
+        /*0148*/ 	.word	.L_x_33@srel
+        /*014c*/ 	.word	0x00000001
+        /*0150*/ 	.word	.L_x_34@srel
+        /*0154*/ 	.word	0x00000001
+        /*0158*/ 	.word	.L_x_35@srel
+        /*015c*/ 	.word	0x00000001
+        /*0160*/ 	.word	.L_x_36@srel
+        /*0164*/ 	.word	0x00000001
+        /*0168*/ 	.word	.L_x_37@srel
+        /*016c*/ 	.word	0x00000001
+        /*0170*/ 	.word	.L_x_38@srel
+        /*0174*/ 	.word	0x00000001
+        /*0178*/ 	.word	.L_x_39@srel
+        /*017c*/ 	.word	0x00000001
+        /*0180*/ 	.word	.L_x_40@srel
+        /*0184*/ 	.word	0x00000001
+        /*0188*/ 	.word	.L_x_41@srel
+        /*018c*/ 	.word	0x00000001
+        /*0190*/ 	.word	.L_x_42@srel
+        /*0194*/ 	.word	0x00000001
+        /*0198*/ 	.word	.L_x_43@srel
+        /*019c*/ 	.word	0x00000001
+        /*01a0*/ 	.word	.L_x_44@srel
+        /*01a4*/ 	.word	0x00000001
+        /*01a8*/ 	.word	.L_x_45@srel
+        /*01ac*/ 	.word	0x00000001
+        /*01b0*/ 	.word	.L_x_46@srel
+        /*01b4*/ 	.word	0x00000001
+        /*01b8*/ 	.word	.L_x_47@srel
+        /*01bc*/ 	.word	0x00000001
+        /*01c0*/ 	.word	.L_x_48@srel
+        /*01c4*/ 	.word	0x00000001
+        /*01c8*/ 	.word	.L_x_49@srel
+        /*01cc*/ 	.word	0x00000001
+        /*01d0*/ 	.word	.L_x_50@srel
+        /*01d4*/ 	.word	0x00000001
+        /*01d8*/ 	.word	.L_x_51@srel
+        /*01dc*/ 	.word	0x00000001
+        /*01e0*/ 	.word	.L_x_52@srel
+        /*01e4*/ 	.word	0x00000001
+        /*01e8*/ 	.word	.L_x_53@srel
+        /*01ec*/ 	.word	0x00000001
+        /*01f0*/ 	.word	.L_x_54@srel
+        /*01f4*/ 	.word	0x00000001
+        /*01f8*/ 	.word	.L_x_55@srel
+        /*01fc*/ 	.word	0x00000001
+        /*0200*/ 	.word	.L_x_56@srel
+        /*0204*/ 	.word	0x00000001
+        /*0208*/ 	.word	.L_x_57@srel
+        /*020c*/ 	.word	0x00000001
+        /*0210*/ 	.word	.L_x_58@srel
+        /*0214*/ 	.word	0x00000001
+        /*0218*/ 	.word	.L_x_59@srel
+        /*021c*/ 	.word	0x00000001
+        /*0220*/ 	.word	.L_x_60@srel
+        /*0224*/ 	.word	0x00000001
+        /*0228*/ 	.word	.L_x_61@srel
+        /*022c*/ 	.word	0x00000001
+        /*0230*/ 	.word	.L_x_62@srel
+        /*0234*/ 	.word	0x00000001
+        /*0238*/ 	.word	.L_x_63@srel
+        /*023c*/ 	.word	0x00000001
+        /*0240*/ 	.word	.L_x_64@srel
+        /*0244*/ 	.word	0x00000001
+        /*0248*/ 	.word	.L_x_65@srel
+        /*024c*/ 	.word	0x00000001
+        /*0250*/ 	.word	.L_x_66@srel
+        /*0254*/ 	.word	0x00000001
+        /*0258*/ 	.word	.L_x_67@srel
+        /*025c*/ 	.word	0x00000001
+        /*0260*/ 	.word	.L_x_68@srel
+        /*0264*/ 	.word	0x00000001
+        /*0268*/ 	.word	.L_x_69@srel
+        /*026c*/ 	.word	0x00000001
+        /*0270*/ 	.word	.L_x_70@srel
+        /*0274*/ 	.word	0x00000001
+        /*0278*/ 	.word	.L_x_71@srel
+        /*027c*/ 	.word	0x00000001
+        /*0280*/ 	.word	.L_x_72@srel
+        /*0284*/ 	.word	0x00000001
+        /*0288*/ 	.word	.L_x_73@srel
+        /*028c*/ 	.word	0x00000001
+        /*0290*/ 	.word	.L_x_74@srel
+        /*0294*/ 	.word	0x00000001
+        /*0298*/ 	.word	.L_x_75@srel
+        /*029c*/ 	.word	0x00000001
+        /*02a0*/ 	.word	.L_x_76@srel
+
+
+	//----- nvinfo : EIATTR_VRC_CTA_INIT_COUNT
+	.align		4
+.L_15:
+        /*02a4*/ 	.byte	0x02, 0x4a
+	.zero		1
+	.zero		1
+
+
+	//----- nvinfo : EIATTR_EXIT_INSTR_OFFSETS
+	.align		4
+        /*02a8*/ 	.byte	0x04, 0x1c
+        /*02aa*/ 	.short	(.L_17 - .L_16)
+
+
+	//   ....[0]....
+.L_16:
+        /*02ac*/ 	.word	.L_x_77@srel
+
+
+	//----- nvinfo : EIATTR_REQNTID
+	.align		4
+.L_17:
+        /*02b0*/ 	.byte	0x04, 0x10
+        /*02b2*/ 	.short	(.L_19 - .L_18)
+.L_18:
+        /*02b4*/ 	.word	0x00000040
+        /*02b8*/ 	.word	0x00000001
+        /*02bc*/ 	.word	0x00000001
+
+
+	//----- nvinfo : EIATTR_CBANK_PARAM_SIZE
+	.align		4
+.L_19:
+        /*02c0*/ 	.byte	0x03, 0x19
+        /*02c2*/ 	.short	0x0018
+
+
+	//----- nvinfo : EIATTR_PARAM_CBANK
+	.align		4
+        /*02c4*/ 	.byte	0x04, 0x0a
+        /*02c6*/ 	.short	(.L_21 - .L_20)
+	.align		4
+.L_20:
+        /*02c8*/ 	.word	index@(.nv.constant0.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe)
+        /*02cc*/ 	.short	0x0380
+        /*02ce*/ 	.short	0x0018
+
+
+	//----- nvinfo : EIATTR_UNKNOWN
+	.align		4
+.L_21:
+        /*02d0*/ 	.byte	0x04, 0x36
+        /*02d2*/ 	.short	(.L_23 - .L_22)
+.L_22:
+        /*02d4*/ 	.word	0x00000008
+.L_23:
+
+
+//--------------------- .nv.compat                --------------------------
+	.section	.nv.compat,"",@"SHT_CUDA_COMPAT_INFO"
+	.align	4
+        /*0000*/ 	.byte	0x02, 0x02, 0x01, 0x00, 0x02, 0x05, 0x05, 0x00, 0x02, 0x03, 0x00, 0x00, 0x02, 0x06, 0x01, 0x00
+
+
+//--------------------- .nv.callgraph             --------------------------
+	.section	.nv.callgraph,"",@"SHT_CUDA_CALLGRAPH"
+	.align	4
+	.sectionentsize	8
+	.align		4
+        /*0000*/ 	.word	0x00000000
+	.align		4
+        /*0004*/ 	.word	0xffffffff
+	.align		4
+        /*0008*/ 	.word	0x00000000
+	.align		4
+        /*000c*/ 	.word	0xfffffffe
+	.align		4
+        /*0010*/ 	.word	0x00000000
+	.align		4
+        /*0014*/ 	.word	0xfffffffd
+	.align		4
+        /*0018*/ 	.word	0x00000000
+	.align		4
+        /*001c*/ 	.word	0xfffffffc
+
+
+//--------------------- .text.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe --------------------------
+	.section	.text.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe,"ax",@progbits
+	.align	128
+        .global         mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe
+        .type           mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe,@function
+        .size           mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe,(.L_x_78 - mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe)
+        .other          mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe,@"STO_CUDA_ENTRY STV_DEFAULT"
+mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe:
+.text.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe:
+        /*0000*/                   LDC R1, c[0x0][0x37c] ;
+        /*0010*/                   S2R R3, SR_CTAID.X ;
+        /*0020*/                   LDC.64 R118, c[0x0][0x380] ;
+        /*0030*/                   HFMA2 R9, -RZ, RZ, 5.9604644775390625e-08, -32768 ;
+        /*0040*/                   LOP3.LUT R108, R108, 0xfffffffb, RZ, 0xc0, !PT ;
+        /*0050*/                   S2R R4, SR_TID.X ;
+        /*0060*/                   MOV R16, 0x2a ;
+        /*0070*/                   LDCU.64 UR4, c[0x0][0x358] ;
+        /*0080*/                   IADD3 R1, PT, PT, R1, -0x98, RZ ;
+        /*0090*/                   S2R R7, SR_CTAID.Y ;
+        /*00a0*/                   IMAD.HI.U32 R0, R3, -0x6db6db6d, RZ ;
+        /*00b0*/                   SHF.R.U32.HI R2, RZ, 0x2, R0.reuse ;
+        /*00c0*/                   SHF.R.U32.HI R5, RZ, 0x3, R0 ;
+        /*00d0*/                   LOP3.LUT P2, RZ, R2.reuse, 0x1, RZ, 0xc0, !PT ;
+        /*00e0*/                   IMAD R8, R2, -0x7, R3 ;
+        /*00f0*/                   SHF.R.U32.HI R3, RZ, 0x5, R4 ;
+        /*0100*/                   SEL R109, RZ, 0xc, !P2 ;
+        /*0110*/                   LEA R8, R8, R3, 0x1 ;
+        /*0120*/                   LOP3.LUT R4, R4, 0x1f, RZ, 0xc0, !PT ;
+        /*0130*/                   LEA R2, R8.reuse, R8, 0x1 ;
+        /*0140*/                   IMAD R6, R8.reuse, R9, -0x15000 ;
+        /*0150*/                   IADD3 R116, PT, PT, R109, -0x2, RZ ;
+        /*0160*/                   IMAD R89, R8, 0x1f800, RZ ;
+        /*0170*/                   IADD3 R3, PT, PT, R2, -0x2, RZ ;
+        /*0180*/                   IMAD R124, R8, 0x1f800, RZ ;
+        /*0190*/                   LEA R0, R7, R4, 0x5 ;
+        /*01a0*/                   IMAD R7, R5, 0x18, R116 ;
+        /*01b0*/                   ISETP.GT.U32.AND P3, PT, R3, 0x29, PT ;
+        /*01c0*/                   IADD3 R2, PT, PT, R2, -0x1, RZ ;
+        /*01d0*/                   IMAD.WIDE.U32 R118, R0, 0x2, R118 ;
+        /*01e0*/                   ISETP.GT.U32.OR P5, PT, R116, 0x17, P3 ;
+        /*01f0*/                   HFMA2 R117, -RZ, RZ, 0, 0 ;
+        /*0200*/                   ISETP.GT.U32.AND P4, PT, R2, 0x29, PT ;
+        /*0210*/                   IMAD R13, R7.reuse, 0x2a, RZ ;
+        /*0220*/                   ISETP.GT.U32.AND P6, PT, R116.reuse, 0x17, PT ;
+        /*0230*/                   IMAD R15, R7, R16, 0x2a ;
+        /*0240*/                   ISETP.GT.U32.OR P1, PT, R116, 0x17, P4 ;
+        /*0250*/                   IMAD.WIDE R12, R13, 0xa800, R118 ;
+        /*0260*/                   SHF.R.S32.HI R121, RZ, 0x1f, R6 ;
+.L_x_1:
+        /*0270*/                   STL [R1+0x90], R0                                        (*"SpillRefill"*);
+        /*0280*/                   IADD3 R115, PT, PT, R6, 0xa800, RZ ;
+        /*0290*/                   IMAD.WIDE R14, R15, 0xa800, R118 ;
+        /*02a0*/                   IADD3 R5, PT, PT, R89, 0x1f800, RZ ;
+        /*02b0*/              @!P5 IADD3 R72, P0, PT, R12.reuse, R6, RZ ;
+        /*02c0*/                   IMAD R7, R7, R16, 0x54 ;
+        /*02d0*/                   SHF.R.S32.HI R120, RZ, 0x1f, R115 ;
+        /*02e0*/              @!P5 IADD3.X R73, PT, PT, R13, R121, RZ, P0, !PT ;
+        /*02f0*/              @!P1 IADD3 R110, P0, PT, R12, R115, RZ ;
+        /*0300*/                   IADD3 R4, PT, PT, R115, 0x15000, RZ ;
+        /*0310*/              @!P1 IADD3.X R111, PT, PT, R13, R120, RZ, P0, !PT ;
+        /*0320*/              @!P6 IADD3 R84, P0, PT, R12, R4, RZ ;
+        /*0330*/                   IADD3 R45, PT, PT, R4, 0xa800, RZ ;
+        /*0340*/              @!P6 IADD3.X R85, PT, PT, RZ, R13, RZ, P0, !PT ;
+        /*0350*/              @!P6 IADD3 R94, P0, PT, R12, R89, RZ ;
+        /*0360*/                   IADD3 R122, PT, PT, R5, 0xa800, RZ ;
+        /*0370*/              @!P6 IADD3.X R95, PT, PT, RZ, R13, RZ, P0, !PT ;
+        /*0380*/              @!P6 IADD3 R112, P0, PT, R12, R45, RZ ;
+        /*0390*/                   IADD3 R109, PT, PT, R109, -0x1, RZ ;
+        /*03a0*/              @!P6 IADD3.X R113, PT, PT, RZ, R13, RZ, P0, !PT ;
+        /*03b0*/                   ISETP.GE.U32.AND P0, PT, R8, 0xd, PT ;
+        /*03c0*/                   P2R R9, PR, RZ, 0x40 ;
+        /*03d0*/                   ISETP.LT.U32.AND P5, PT, R116, 0x18, !P0 ;
+        /*03e0*/                   ISETP.GT.U32.OR P6, PT, R109, 0x17, P3 ;
+        /*03f0*/                   IADD3 R19, PT, PT, R7.reuse, 0x7e, RZ ;
+        /*0400*/                   IADD3 R51, PT, PT, R7, 0x1ce, RZ ;
+        /*0410*/                   IADD3 R123, PT, PT, R4, 0xa800, RZ ;
+        /*0420*/                   IMAD.WIDE R18, R19, 0xa800, R118 ;
+        /*0430*/               @P5 IADD3 R10, P1, PT, R12, R5, RZ ;
+        /*0440*/                   IMAD.WIDE R50, R51, 0xa800, R118 ;
+        /*0450*/               @P5 LOP3.LUT R108, R108, 0x4, RZ, 0xfc, !PT ;
+        /*0460*/               @P5 IADD3.X R11, PT, PT, RZ, R13.reuse, RZ, P1, !PT ;
+        /*0470*/               @P5 IADD3 R36, P1, PT, R12, R122, RZ ;
+        /*0480*/                   LOP3.LUT R108, R108, 0xfffffff7, RZ, 0xc0, !PT ;
+        /*0490*/               @P5 IADD3.X R37, PT, PT, RZ, R13, RZ, P1, !PT ;
+        /*04a0*/                   ISETP.GT.U32.AND P5, PT, R109, 0x17, PT ;
+        /*04b0*/                   P2R R114, PR, RZ, 0x20 ;
+        /*04c0*/              @!P5 IADD3 R46, P1, PT, R89, R14, RZ ;
+        /*04d0*/              @!P5 IADD3.X R47, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*04e0*/              @!P5 IADD3 R48, P1, PT, R4, R14, RZ ;
+        /*04f0*/              @!P5 IADD3.X R49, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*0500*/              @!P5 IADD3 R52, P1, PT, R45, R14, RZ ;
+        /*0510*/              @!P5 IADD3.X R53, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*0520*/                   ISETP.GT.U32.OR P5, PT, R109, 0x17, P4 ;
+        /*0530*/              @!P6 IADD3 R106, P1, PT, R6, R14, RZ ;
+        /*0540*/              @!P6 IADD3.X R107, PT, PT, R15, R121, RZ, P1, !PT ;
+        /*0550*/                   ISETP.LT.U32.AND P6, PT, R3, 0x2a, !P2 ;
+        /*0560*/                   P2R R24, PR, RZ, 0x40 ;
+        /*0570*/              @!P5 IADD3 R12, P1, PT, R115, R14, RZ ;
+        /*0580*/              @!P5 IADD3.X R13, PT, PT, R15, R120, RZ, P1, !PT ;
+        /*0590*/                   ISETP.LT.U32.AND P5, PT, R109, 0x18, !P0 ;
+        /*05a0*/               @P5 IADD3 R102, P0, PT, R5, R14.reuse, RZ ;
+        /*05b0*/               @P5 LOP3.LUT R108, R108, 0x8, RZ, 0xfc, !PT ;
+        /*05c0*/               @P5 IADD3.X R103, PT, PT, RZ, R15.reuse, RZ, P0, !PT ;
+        /*05d0*/               @P5 IADD3 R104, P0, PT, R122, R14, RZ ;
+        /*05e0*/                   LOP3.LUT R108, R108, 0xfffffdff, RZ, 0xc0, !PT ;
+        /*05f0*/               @P5 IADD3.X R105, PT, PT, RZ, R15, RZ, P0, !PT ;
+        /*0600*/                   IMAD.WIDE R14, R7, 0xa800, R118 ;
+        /*0610*/                   ISETP.LT.U32.AND P5, PT, R2, 0x2a, !P2 ;
+        /*0620*/               @P2 LOP3.LUT R108, R108, 0x200, RZ, 0xfc, !PT ;
+        /*0630*/              @!P4 IADD3 R30, P0, PT, R115, R14, RZ ;
+        /*0640*/              @!P4 IADD3.X R31, PT, PT, R15, R120, RZ, P0, !PT ;
+        /*0650*/              @!P3 IADD3 R98, P0, PT, R6, R14, RZ ;
+        /*0660*/              @!P3 IADD3.X R99, PT, PT, R15, R121, RZ, P0, !PT ;
+        /*0670*/                   ISETP.GT.U32.AND P0, PT, R8, 0xc, PT ;
+        /*0680*/                   MOV R0, RZ ;
+        /*0690*/              @!P3 LD.E.U16 R99, desc[UR4][R98.64] ;
+        /*06a0*/              @!P0 IADD3 R22, P1, PT, R5, R14, RZ ;
+        /*06b0*/              @!P0 IADD3.X R23, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*06c0*/              @!P0 IADD3 R62, P1, PT, R122, R14, RZ ;
+        /*06d0*/              @!P0 IADD3.X R63, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*06e0*/                   IADD3 R15, PT, PT, R7, 0x1f8, RZ ;
+        /*06f0*/                   IMAD.WIDE R14, R15, 0xa800, R118 ;
+        /*0700*/               @P5 IADD3 R68, P1, PT, R115, R14, RZ ;
+        /*0710*/               @P5 IADD3.X R69, PT, PT, R15, R120, RZ, P1, !PT ;
+        /*0720*/               @P6 IADD3 R58, P1, PT, R6, R14, RZ ;
+        /*0730*/               @P6 IADD3.X R59, PT, PT, R15, R121, RZ, P1, !PT ;
+        /*0740*/              @!P2 IADD3 R16, P1, PT, R4, R14.reuse, RZ ;
+        /*0750*/                   ISETP.LT.U32.AND P6, PT, R2, 0x2a, !P2 ;
+        /*0760*/              @!P2 IADD3.X R17, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*0770*/              @!P2 IADD3 R38, P1, PT, R89, R14, RZ ;
+        /*0780*/              @!P2 IADD3.X R39, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*0790*/              @!P2 IADD3 R92, P1, PT, R45, R14, RZ ;
+        /*07a0*/              @!P2 IADD3.X R93, PT, PT, RZ, R15, RZ, P1, !PT ;
+        /*07b0*/                   ISETP.LT.U32.AND P1, PT, R8, 0xd, !P2 ;
+        /*07c0*/               @P1 IADD3 R80, P5, PT, R5, R14, RZ ;
+        /*07d0*/               @P1 IADD3.X R81, PT, PT, RZ, R15, RZ, P5, !PT ;
+        /*07e0*/               @P1 IADD3 R96, P5, PT, R122, R14, RZ ;
+        /*07f0*/               @P1 IADD3.X R97, PT, PT, RZ, R15, RZ, P5, !PT ;
+        /*0800*/                   IADD3 R15, PT, PT, R7, 0x2a, RZ ;
+        /*0810*/                   IMAD.WIDE R14, R15, 0xa800, R118 ;
+        /*0820*/              @!P4 IADD3 R76, P5, PT, R115, R14, RZ ;
+        /*0830*/              @!P4 IADD3.X R77, PT, PT, R15, R120, RZ, P5, !PT ;
+        /*0840*/              @!P3 IADD3 R28, P5, PT, R6, R14, RZ ;
+        /*0850*/              @!P3 IADD3.X R29, PT, PT, R15, R121, RZ, P5, !PT ;
+        /*0860*/              @!P0 IADD3 R100, P5, PT, R5, R14, RZ ;
+        /*0870*/              @!P0 IADD3.X R101, PT, PT, RZ, R15, RZ, P5, !PT ;
+        /*0880*/              @!P0 IADD3 R66, P5, PT, R122, R14, RZ ;
+        /*0890*/              @!P0 IADD3.X R67, PT, PT, RZ, R15, RZ, P5, !PT ;
+        /*08a0*/                   IADD3 R15, PT, PT, R7, 0x54, RZ ;
+        /*08b0*/                   IMAD.WIDE R14, R15, 0xa800, R118 ;
+        /*08c0*/              @!P4 IADD3 R78, P5, PT, R115, R14, RZ ;
+        /*08d0*/              @!P4 IADD3.X R79, PT, PT, R15, R120, RZ, P5, !PT ;
+        /*08e0*/              @!P3 IADD3 R82, P5, PT, R6, R14, RZ ;
+        /*08f0*/              @!P3 IADD3.X R83, PT, PT, R15, R121, RZ, P5, !PT ;
+        /*0900*/              @!P0 IADD3 R90, P5, PT, R5, R14, RZ ;
+        /*0910*/              @!P0 IADD3.X R91, PT, PT, RZ, R15, RZ, P5, !PT ;
+        /*0920*/              @!P0 IADD3 R14, P5, PT, R122, R14, RZ ;
+        /*0930*/              @!P0 IADD3.X R15, PT, PT, RZ, R15, RZ, P5, !PT ;
+        /*0940*/              @!P4 IADD3 R20, P5, PT, R115, R18, RZ ;
+        /*0950*/              @!P4 IADD3.X R21, PT, PT, R19, R120, RZ, P5, !PT ;
+        /*0960*/              @!P3 IADD3 R86, P5, PT, R6, R18, RZ ;
+        /*0970*/              @!P3 IADD3.X R87, PT, PT, R19, R121, RZ, P5, !PT ;
+        /*0980*/              @!P0 IADD3 R56, P5, PT, R5, R18, RZ ;
+        /*0990*/              @!P0 IADD3.X R57, PT, PT, RZ, R19, RZ, P5, !PT ;
+        /*09a0*/              @!P0 IADD3 R70, P5, PT, R122, R18, RZ ;
+        /*09b0*/              @!P0 IADD3.X R71, PT, PT, RZ, R19, RZ, P5, !PT ;
+        /*09c0*/                   IADD3 R19, PT, PT, R7, 0x222, RZ ;
+        /*09d0*/                   IMAD.WIDE R18, R19, 0xa800, R118 ;
+        /*09e0*/               @P6 IADD3 R74, P5, PT, R115, R18, RZ ;
+        /*09f0*/               @P6 IADD3.X R75, PT, PT, R19, R120, RZ, P5, !PT ;
+        /*0a00*/                   ISETP.NE.AND P6, PT, R24, RZ, PT ;
+        /*0a10*/               @P6 IADD3 R34, P5, PT, R6, R18, RZ ;
+        /*0a20*/               @P6 IADD3.X R35, PT, PT, R19, R121, RZ, P5, !PT ;
+        /*0a30*/              @!P2 IADD3 R88, P5, PT, R89, R18, RZ ;
+        /*0a40*/              @!P2 IADD3.X R89, PT, PT, RZ, R19, RZ, P5, !PT ;
+        /*0a50*/              @!P2 IADD3 R24, P5, PT, R4, R18, RZ ;
+        /*0a60*/              @!P2 IADD3.X R25, PT, PT, RZ, R19, RZ, P5, !PT ;
+        /*0a70*/              @!P2 IADD3 R44, P5, PT, R45, R18, RZ ;
+        /*0a80*/              @!P2 IADD3.X R45, PT, PT, RZ, R19.reuse, RZ, P5, !PT ;
+        /*0a90*/               @P1 IADD3 R42, P5, PT, R5, R18.reuse, RZ ;
+        /*0aa0*/               @P1 IADD3 R40, P2, PT, R122, R18, RZ ;
+        /*0ab0*/               @P1 IADD3.X R43, PT, PT, RZ, R19.reuse, RZ, P5, !PT ;
+        /*0ac0*/              @!P3 IADD3 R26, P5, PT, R6, R50, RZ ;
+        /*0ad0*/               @P1 IADD3.X R41, PT, PT, RZ, R19, RZ, P2, !PT ;
+        /*0ae0*/               @P1 LD.E.U16 R42, desc[UR4][R42.64] ;
+        /*0af0*/              @!P3 IADD3.X R27, PT, PT, R51, R121, RZ, P5, !PT ;
+        /*0b00*/              @!P0 IADD3 R60, P5, PT, R122, R50.reuse, RZ ;
+        /*0b10*/               @P1 LD.E.U16 R40, desc[UR4][R40.64] ;
+        /*0b20*/              @!P4 IADD3 R64, P2, PT, R115, R50.reuse, RZ ;
+        /*0b30*/              @!P0 IADD3.X R61, PT, PT, RZ, R51.reuse, RZ, P5, !PT ;
+        /*0b40*/              @!P0 IADD3 R32, P5, PT, R5, R50, RZ ;
+        /*0b50*/              @!P4 IADD3.X R65, PT, PT, R51, R120, RZ, P2, !PT ;
+        /*0b60*/              @!P0 IADD3.X R33, PT, PT, RZ, R51, RZ, P5, !PT ;
+        /*0b70*/                   IADD3 R54, P5, PT, R123, R50.reuse, RZ ;
+        /*0b80*/                   LOP3.LUT P2, RZ, R108, 0x4, RZ, 0xc0, !PT ;
+        /*0b90*/                   IADD3.X R55, PT, PT, RZ, R51.reuse, RZ, P5, !PT ;
+        /*0ba0*/                   IADD3 R18, P5, PT, R4, R50.reuse, RZ ;
+        /*0bb0*/                   IADD3 R50, P6, PT, R124, R50, RZ ;
+        /*0bc0*/                   IADD3.X R19, PT, PT, RZ, R51, RZ, P5, !PT ;
+        /*0bd0*/                   LD.E.U16 R55, desc[UR4][R54.64] ;
+        /*0be0*/                   ISETP.GT.U32.OR P5, PT, R116, 0x17, P3 ;
+        /*0bf0*/                   IADD3.X R51, PT, PT, RZ, R51, RZ, P6, !PT ;
+        /*0c00*/               @P2 LD.E.U16 R10, desc[UR4][R10.64] ;
+        /*0c10*/                   ISETP.GT.U32.OR P6, PT, R116, 0x17, P4 ;
+        /*0c20*/               @P2 LD.E.U16 R36, desc[UR4][R36.64] ;
+        /*0c30*/              @!P5 LD.E.U16 R72, desc[UR4][R72.64] ;
+        /*0c40*/              @!P6 LD.E.U16 R110, desc[UR4][R110.64] ;
+        /*0c50*/              @!P5 SHF.L.U32 R117, R72, 0x10, RZ ;
+        /*0c60*/                   ISETP.NE.AND P5, PT, R114, RZ, PT ;
+        /*0c70*/              @!P6 SHF.L.U32 R0, R110, 0x10, RZ ;
+        /*0c80*/                   ISETP.NE.AND P6, PT, R9, RZ, PT ;
+        /*0c90*/              @!P5 LD.E.U16 R46, desc[UR4][R46.64] ;
+        /*0ca0*/              @!P6 LD.E.U16 R84, desc[UR4][R84.64] ;
+        /*0cb0*/              @!P6 LD.E.U16 R94, desc[UR4][R94.64] ;
+        /*0cc0*/              @!P6 LD.E.U16 R112, desc[UR4][R112.64] ;
+        /*0cd0*/              @!P5 LD.E.U16 R48, desc[UR4][R48.64] ;
+        /*0ce0*/              @!P5 LD.E.U16 R52, desc[UR4][R52.64] ;
+        /*0cf0*/                   IADD3 R37, PT, PT, R7, 0x1a4, RZ ;
+        /*0d00*/                   HFMA2 R114, -RZ, RZ, 0, 0 ;
+        /*0d10*/                   MOV R9, RZ ;
+.L_x_2:
+        /*0d20*/                   STL [R1+0x64], R117                                      (*"SpillRefill"*);
+        /*0d30*/                   MOV R72, RZ ;
+        /*0d40*/               @P2 SHF.L.U32 R72, R10, 0x10, RZ ;
+        /*0d50*/                   CS2R R10, SRZ ;
+        /*0d60*/                   CS2R R116, SRZ ;
+.L_x_3:
+        /*0d70*/                   STL [R1+0x8], R0                                         (*"SpillRefill"*);
+        /*0d80*/                   HFMA2 R0, -RZ, RZ, 0, 0 ;
+        /*0d90*/               @P2 SHF.L.U32 R0, R36, 0x10, RZ ;
+        /*0da0*/                   ISETP.GT.U32.OR P2, PT, R109, 0x17, P3 ;
+        /*0db0*/              @!P2 LD.E.U16 R106, desc[UR4][R106.64] ;
+        /*0dc0*/              @!P5 SHF.L.U32 R9, R46, 0x10, RZ ;
+        /*0dd0*/                   IMAD.WIDE R46, R37, 0xa800, R118 ;
+        /*0de0*/              @!P6 SHF.L.U32 R117, R84, 0x10, RZ ;
+        /*0df0*/              @!P6 SHF.L.U32 R116, R94, 0x10, RZ ;
+.L_x_4:
+        /*0e00*/                   STL [R1+0x68], R117                                      (*"SpillRefill"*);
+        /*0e10*/              @!P6 SHF.L.U32 R114, R112, 0x10, RZ ;
+.L_x_5:
+        /*0e20*/                   STL [R1+0x70], R116                                      (*"SpillRefill"*);
+        /*0e30*/              @!P5 SHF.L.U32 R10, R48, 0x10, RZ ;
+        /*0e40*/              @!P5 SHF.L.U32 R11, R52, 0x10, RZ ;
+        /*0e50*/              @!P0 LD.E.U16 R117, desc[UR4][R22.64] ;
+        /*0e60*/              @!P4 IADD3 R48, P5, PT, R115, R46, RZ ;
+.L_x_6:
+        /*0e70*/                   STL [R1+0x6c], R114                                      (*"SpillRefill"*);
+        /*0e80*/              @!P4 IADD3.X R49, PT, PT, R47, R120, RZ, P5, !PT ;
+.L_x_7:
+        /*0e90*/                   STL [R1], R72                                            (*"SpillRefill"*);
+        /*0ea0*/                   LOP3.LUT P6, RZ, R108, 0x8, RZ, 0xc0, !PT ;
+        /*0eb0*/                   IADD3 R107, PT, PT, R7, 0xa8, RZ ;
+        /*0ec0*/              @!P4 LD.E.U16 R116, desc[UR4][R30.64] ;
+        /*0ed0*/              @!P4 LD.E.U16 R114, desc[UR4][R76.64] ;
+        /*0ee0*/              @!P3 IADD3 R72, P5, PT, R6, R46, RZ ;
+        /*0ef0*/              @!P3 IADD3.X R73, PT, PT, R47, R121, RZ, P5, !PT ;
+        /*0f00*/               @P6 LD.E.U16 R102, desc[UR4][R102.64] ;
+        /*0f10*/              @!P0 IADD3 R52, P5, PT, R5, R46, RZ ;
+        /*0f20*/               @P6 LD.E.U16 R104, desc[UR4][R104.64] ;
+        /*0f30*/              @!P0 IADD3.X R53, PT, PT, RZ, R47.reuse, RZ, P5, !PT ;
+        /*0f40*/              @!P0 IADD3 R36, P5, PT, R122, R46.reuse, RZ ;
+.L_x_8:
+        /*0f50*/                   STL [R1+0x60], R0                                        (*"SpillRefill"*);
+        /*0f60*/              @!P0 IADD3.X R37, PT, PT, RZ, R47, RZ, P5, !PT ;
+        /*0f70*/              @!P0 LD.E.U16 R52, desc[UR4][R52.64] ;
+        /*0f80*/                   IADD3 R94, P5, PT, R123, R46, RZ ;
+        /*0f90*/                   IADD3.X R95, PT, PT, RZ, R47.reuse, RZ, P5, !PT ;
+        /*0fa0*/                   IADD3 R84, P5, PT, R4, R46.reuse, RZ ;
+.L_x_9:
+        /*0fb0*/                   STL [R1+0x74], R9                                        (*"SpillRefill"*);
+        /*0fc0*/                   IADD3.X R85, PT, PT, RZ, R47, RZ, P5, !PT ;
+        /*0fd0*/                   LD.E.U16 R53, desc[UR4][R50.64] ;
+        /*0fe0*/                   IADD3 R46, P5, PT, R124, R46, RZ ;
+        /*0ff0*/                   IADD3.X R47, PT, PT, RZ, R47, RZ, P5, !PT ;
+        /*1000*/                   ISETP.GT.U32.OR P5, PT, R109, 0x17, P4 ;
+        /*1010*/                   CS2R R124, SRZ ;
+.L_x_10:
+        /*1020*/                   STL [R1+0x78], R10                                       (*"SpillRefill"*);
+        /*1030*/                   IADD3 R110, PT, PT, R7.reuse, 0xfc, RZ ;
+        /*1040*/                   IADD3 R30, PT, PT, R7, 0x126, RZ ;
+        /*1050*/                   LD.E.U16 R51, desc[UR4][R46.64] ;
+        /*1060*/                   LD.E.U16 R50, desc[UR4][R84.64] ;
+        /*1070*/              @!P5 LD.E.U16 R13, desc[UR4][R12.64] ;
+        /*1080*/                   HFMA2 R12, -RZ, RZ, 0, 0 ;
+        /*1090*/              @!P2 SHF.L.U32 R125, R106, 0x10, RZ ;
+        /*10a0*/                   LOP3.LUT P2, RZ, R108, 0x200, RZ, 0xc0, !PT ;
+.L_x_11:
+        /*10b0*/                   STL [R1+0x7c], R11                                       (*"SpillRefill"*);
+.L_x_12:
+        /*10c0*/                   STL [R1+0x80], R125                                      (*"SpillRefill"*);
+        /*10d0*/                   IMAD.WIDE R110, R110, 0xa800, R118 ;
+        /*10e0*/                   IMAD.WIDE R30, R30, 0xa800, R118.reuse ;
+        /*10f0*/              @!P0 LD.E.U16 R125, desc[UR4][R70.64] ;
+        /*1100*/               @P6 SHF.L.U32 R124, R104, 0x10, RZ ;
+        /*1110*/              @!P5 SHF.L.U32 R12, R13, 0x10, RZ ;
+        /*1120*/                   MOV R13, RZ ;
+        /*1130*/               @P6 SHF.L.U32 R13, R102, 0x10, RZ ;
+        /*1140*/                   IMAD.WIDE R102, R107, 0xa800, R118 ;
+        /*1150*/                   IADD3 R107, PT, PT, R7, 0xd2, RZ ;
+        /*1160*/              @!P4 IADD3 R104, P5, PT, R115, R102, RZ ;
+        /*1170*/                   IMAD.WIDE R106, R107, 0xa800, R118 ;
+        /*1180*/              @!P4 IADD3.X R105, PT, PT, R103, R120, RZ, P5, !PT ;
+        /*1190*/              @!P4 IADD3 R108, P5, PT, R115, R106, RZ ;
+.L_x_13:
+        /*11a0*/                   STL [R1+0x84], R12                                       (*"SpillRefill"*);
+        /*11b0*/              @!P4 IADD3.X R109, PT, PT, R107, R120, RZ, P5, !PT ;
+.L_x_14:
+        /*11c0*/                   STL [R1+0x88], R13                                       (*"SpillRefill"*);
+        /*11d0*/              @!P4 LD.E.U16 R11, desc[UR4][R104.64] ;
+        /*11e0*/              @!P4 LD.E.U16 R12, desc[UR4][R20.64] ;
+        /*11f0*/              @!P4 LD.E.U16 R13, desc[UR4][R78.64] ;
+        /*1200*/              @!P4 LD.E.U16 R10, desc[UR4][R108.64] ;
+        /*1210*/              @!P4 IADD3 R112, P5, PT, R115, R110, RZ ;
+        /*1220*/              @!P4 IADD3.X R113, PT, PT, R111, R120, RZ, P5, !PT ;
+        /*1230*/              @!P4 LD.E.U16 R9, desc[UR4][R112.64] ;
+        /*1240*/                   IADD3 R20, PT, PT, R7, 0x150, RZ ;
+        /*1250*/              @!P4 IADD3 R76, P5, PT, R115, R30, RZ ;
+        /*1260*/                   IADD3 R78, PT, PT, R7, 0x17a, RZ ;
+        /*1270*/                   IMAD.WIDE R20, R20, 0xa800, R118 ;
+        /*1280*/              @!P4 IADD3.X R77, PT, PT, R31, R120, RZ, P5, !PT ;
+        /*1290*/                   IMAD.WIDE R78, R78, 0xa800, R118 ;
+        /*12a0*/              @!P4 IADD3 R104, P5, PT, R115, R20, RZ ;
+        /*12b0*/                   ISETP.LT.U32.AND P6, PT, R2, 0x2a, !P2 ;
+.L_x_15:
+        /*12c0*/                   STL [R1+0x8c], R124                                      (*"SpillRefill"*);
+        /*12d0*/              @!P4 IADD3.X R105, PT, PT, R21, R120, RZ, P5, !PT ;
+        /*12e0*/              @!P4 IADD3 R108, P5, PT, R115, R78, RZ ;
+.L_x_16:
+        /*12f0*/                   STL [R1+0x94], R7                                        (*"SpillRefill"*);
+        /*1300*/              @!P4 IADD3.X R109, PT, PT, R79, R120, RZ, P5, !PT ;
+        /*1310*/              @!P4 LD.E.U16 R112, desc[UR4][R76.64] ;
+        /*1320*/              @!P4 LD.E.U16 R0, desc[UR4][R108.64] ;
+        /*1330*/              @!P4 LD.E.U16 R7, desc[UR4][R104.64] ;
+        /*1340*/               @P6 LD.E.U16 R98, desc[UR4][R74.64] ;
+        /*1350*/              @!P4 LD.E.U16 R108, desc[UR4][R64.64] ;
+        /*1360*/              @!P4 LD.E.U16 R105, desc[UR4][R48.64] ;
+        /*1370*/               @P6 LD.E.U16 R104, desc[UR4][R68.64] ;
+        /*1380*/              @!P3 IADD3 R76, P5, PT, R6, R102, RZ ;
+.L_x_17:
+        /*1390*/              @!P4 STL [R1+0x5c], R116                                      (*"SpillRefill"*);
+        /*13a0*/              @!P3 IADD3.X R77, PT, PT, R103, R121, RZ, P5, !PT ;
+.L_x_18:
+        /*13b0*/              @!P4 STL [R1+0x58], R114                                      (*"SpillRefill"*);
+        /*13c0*/              @!P3 IADD3 R48, P5, PT, R6, R106, RZ ;
+        /*13d0*/              @!P2 LD.E.U16 R118, desc[UR4][R16.64] ;
+        /*13e0*/              @!P3 IADD3.X R49, PT, PT, R107, R121.reuse, RZ, P5, !PT ;
+        /*13f0*/              @!P3 IADD3 R64, P5, PT, R6.reuse, R110, RZ ;
+        /*1400*/              @!P2 LD.E.U16 R115, desc[UR4][R38.64] ;
+        /*1410*/              @!P3 IADD3.X R65, PT, PT, R111, R121, RZ, P5, !PT ;
+        /*1420*/              @!P2 LD.E.U16 R109, desc[UR4][R44.64] ;
+        /*1430*/              @!P3 IADD3 R68, P5, PT, R6, R30, RZ ;
+        /*1440*/              @!P0 LD.E.U16 R114, desc[UR4][R62.64] ;
+        /*1450*/              @!P3 IADD3.X R69, PT, PT, R31, R121, RZ, P5, !PT ;
+        /*1460*/              @!P0 LD.E.U16 R116, desc[UR4][R66.64] ;
+        /*1470*/              @!P2 LD.E.U16 R113, desc[UR4][R88.64] ;
+        /*1480*/              @!P0 LD.E.U16 R66, desc[UR4][R60.64] ;
+.L_x_19:
+        /*1490*/              @!P4 STL [R1+0x54], R13                                       (*"SpillRefill"*);
+.L_x_20:
+        /*14a0*/              @!P4 STL [R1+0x50], R12                                       (*"SpillRefill"*);
+.L_x_21:
+        /*14b0*/              @!P4 STL [R1+0x4c], R11                                       (*"SpillRefill"*);
+        /*14c0*/              @!P3 LD.E.U16 R13, desc[UR4][R28.64] ;
+        /*14d0*/              @!P3 LD.E.U16 R12, desc[UR4][R82.64] ;
+.L_x_22:
+        /*14e0*/              @!P4 STL [R1+0x48], R10                                       (*"SpillRefill"*);
+        /*14f0*/              @!P3 LD.E.U16 R11, desc[UR4][R86.64] ;
+        /*1500*/              @!P3 IADD3 R28, P5, PT, R6, R20, RZ ;
+        /*1510*/              @!P3 LD.E.U16 R82, desc[UR4][R26.64] ;
+        /*1520*/              @!P3 LD.E.U16 R10, desc[UR4][R76.64] ;
+        /*1530*/              @!P3 IADD3.X R29, PT, PT, R21, R121.reuse, RZ, P5, !PT ;
+        /*1540*/              @!P3 IADD3 R74, P5, PT, R6, R78, RZ ;
+.L_x_23:
+        /*1550*/              @!P4 STL [R1+0x44], R9                                        (*"SpillRefill"*);
+        /*1560*/              @!P3 LD.E.U16 R6, desc[UR4][R68.64] ;
+        /*1570*/              @!P3 LD.E.U16 R86, desc[UR4][R64.64] ;
+        /*1580*/              @!P3 LD.E.U16 R9, desc[UR4][R48.64] ;
+        /*1590*/              @!P3 IADD3.X R75, PT, PT, R79, R121, RZ, P5, !PT ;
+        /*15a0*/              @!P0 IADD3 R76, P5, PT, R5, R78.reuse, RZ ;
+.L_x_24:
+        /*15b0*/              @!P4 STL [R1+0x40], R112                                      (*"SpillRefill"*);
+        /*15c0*/              @!P0 IADD3.X R77, PT, PT, RZ, R79, RZ, P5, !PT ;
+        /*15d0*/              @!P3 LD.E.U16 R121, desc[UR4][R72.64] ;
+        /*15e0*/              @!P0 IADD3 R48, P5, PT, R122, R78, RZ ;
+.L_x_25:
+        /*15f0*/              @!P4 STL [R1+0x3c], R7                                        (*"SpillRefill"*);
+        /*1600*/              @!P0 IADD3.X R49, PT, PT, RZ, R79, RZ, P5, !PT ;
+.L_x_26:
+        /*1610*/              @!P4 STL [R1+0x38], R0                                        (*"SpillRefill"*);
+        /*1620*/              @!P2 LD.E.U16 R112, desc[UR4][R24.64] ;
+        /*1630*/              @!P3 LD.E.U16 R7, desc[UR4][R28.64] ;
+.L_x_27:
+        /*1640*/              @!P4 STL [R1+0x34], R105                                      (*"SpillRefill"*);
+        /*1650*/              @!P3 LD.E.U16 R0, desc[UR4][R74.64] ;
+        /*1660*/                   IADD3 R28, P5, PT, R123, R78, RZ ;
+.L_x_28:
+        /*1670*/              @!P4 STL [R1+0x30], R108                                      (*"SpillRefill"*);
+        /*1680*/                   IADD3.X R29, PT, PT, RZ, R79, RZ, P5, !PT ;
+        /*1690*/                   IMAD R105, R8, 0x1f800, RZ ;
+.L_x_29:
+        /*16a0*/               @P6 STL [R1+0x24], R98                                       (*"SpillRefill"*);
+        /*16b0*/                   IADD3 R64, P5, PT, R4, R78, RZ ;
+.L_x_30:
+        /*16c0*/               @P6 STL [R1+0x2c], R104                                      (*"SpillRefill"*);
+        /*16d0*/                   ISETP.LT.U32.AND P6, PT, R3, 0x2a, !P2 ;
+        /*16e0*/                   IADD3.X R65, PT, PT, RZ, R79, RZ, P5, !PT ;
+        /*16f0*/               @P1 LD.E.U16 R108, desc[UR4][R96.64] ;
+        /*1700*/                   IADD3 R68, P5, PT, R105, R78, RZ ;
+        /*1710*/                   LD.E.U16 R46, desc[UR4][R28.64] ;
+        /*1720*/                   IADD3.X R69, PT, PT, RZ, R79, RZ, P5, !PT ;
+        /*1730*/              @!P0 IADD3 R26, P5, PT, R5, R20.reuse, RZ ;
+        /*1740*/              @!P2 LD.E.U16 R104, desc[UR4][R92.64] ;
+        /*1750*/              @!P0 IADD3.X R27, PT, PT, RZ, R21, RZ, P5, !PT ;
+        /*1760*/               @P6 LD.E.U16 R119, desc[UR4][R34.64] ;
+        /*1770*/               @P6 LD.E.U16 R120, desc[UR4][R58.64] ;
+.L_x_31:
+        /*1780*/              @!P3 STL [R1+0x28], R99                                       (*"SpillRefill"*);
+        /*1790*/              @!P0 IADD3 R34, P5, PT, R122, R20, RZ ;
+        /*17a0*/               @P1 LD.E.U16 R93, desc[UR4][R80.64] ;
+        /*17b0*/              @!P0 IADD3.X R35, PT, PT, RZ, R21.reuse, RZ, P5, !PT ;
+        /*17c0*/                   IADD3 R16, P5, PT, R123, R20.reuse, RZ ;
+        /*17d0*/                   IMAD R3, R8, 0x1f800, RZ ;
+        /*17e0*/                   CS2R R28, SRZ ;
+        /*17f0*/                   LD.E.U16 R99, desc[UR4][R18.64] ;
+        /*1800*/                   IADD3.X R17, PT, PT, RZ, R21.reuse, RZ, P5, !PT ;
+        /*1810*/                   IADD3 R24, P5, PT, R4, R20.reuse, RZ ;
+        /*1820*/                   LD.E.U16 R68, desc[UR4][R68.64] ;
+        /*1830*/                   IADD3.X R25, PT, PT, RZ, R21, RZ, P5, !PT ;
+        /*1840*/                   LD.E.U16 R92, desc[UR4][R94.64] ;
+        /*1850*/                   IADD3 R20, P5, PT, R105, R20, RZ ;
+.L_x_32:
+        /*1860*/              @!P3 STL [R1+0x20], R13                                       (*"SpillRefill"*);
+        /*1870*/                   IADD3.X R21, PT, PT, RZ, R21, RZ, P5, !PT ;
+        /*1880*/              @!P0 IADD3 R38, P5, PT, R5.reuse, R102.reuse, RZ ;
+.L_x_33:
+        /*1890*/              @!P3 STL [R1+0x1c], R12                                       (*"SpillRefill"*);
+        /*18a0*/              @!P0 IADD3.X R39, PT, PT, RZ, R103.reuse, RZ, P5, !PT ;
+        /*18b0*/                   CS2R R18, SRZ ;
+        /*18c0*/              @!P0 IADD3 R44, P5, PT, R122, R102, RZ ;
+        /*18d0*/                   LD.E.U16 R71, desc[UR4][R20.64] ;
+        /*18e0*/              @!P0 IADD3.X R45, PT, PT, RZ, R103, RZ, P5, !PT ;
+.L_x_34:
+        /*18f0*/              @!P3 STL [R1+0x18], R11                                       (*"SpillRefill"*);
+        /*1900*/              @!P0 IADD3 R58, P5, PT, R5, R110, RZ ;
+        /*1910*/              @!P0 LD.E.U16 R12, desc[UR4][R56.64] ;
+        /*1920*/              @!P0 IADD3.X R59, PT, PT, RZ, R111.reuse, RZ, P5, !PT ;
+        /*1930*/              @!P0 IADD3 R22, P5, PT, R122, R110, RZ ;
+.L_x_35:
+        /*1940*/              @!P3 STL [R1+0x14], R10                                       (*"SpillRefill"*);
+        /*1950*/              @!P0 IADD3.X R23, PT, PT, RZ, R111, RZ, P5, !PT ;
+        /*1960*/              @!P0 LD.E.U16 R11, desc[UR4][R90.64] ;
+        /*1970*/              @!P0 LD.E.U16 R97, desc[UR4][R22.64] ;
+        /*1980*/              @!P0 LD.E.U16 R10, desc[UR4][R14.64] ;
+        /*1990*/              @!P0 LD.E.U16 R91, desc[UR4][R58.64] ;
+.L_x_36:
+        /*19a0*/              @!P3 STL [R1+0x10], R9                                        (*"SpillRefill"*);
+        /*19b0*/              @!P0 IADD3 R14, P5, PT, R5, R30, RZ ;
+        /*19c0*/              @!P0 LD.E.U16 R13, desc[UR4][R38.64] ;
+        /*19d0*/              @!P0 IADD3.X R15, PT, PT, RZ, R31.reuse, RZ, P5, !PT ;
+        /*19e0*/              @!P0 IADD3 R62, P5, PT, R122, R30.reuse, RZ ;
+        /*19f0*/                   IMAD R22, R8, 0x1f800, RZ ;
+        /*1a00*/              @!P0 LD.E.U16 R9, desc[UR4][R100.64] ;
+        /*1a10*/              @!P0 IADD3.X R63, PT, PT, RZ, R31.reuse, RZ, P5, !PT ;
+        /*1a20*/                   IADD3 R60, P5, PT, R123, R30.reuse, RZ ;
+        /*1a30*/              @!P0 LD.E.U16 R96, desc[UR4][R14.64] ;
+        /*1a40*/                   IADD3.X R61, PT, PT, RZ, R31, RZ, P5, !PT ;
+.L_x_37:
+        /*1a50*/              @!P3 STL [R1+0xc], R6                                         (*"SpillRefill"*);
+        /*1a60*/                   IADD3 R58, P5, PT, R4, R30, RZ ;
+        /*1a70*/              @!P0 LD.E.U16 R39, desc[UR4][R76.64] ;
+        /*1a80*/                   IADD3.X R59, PT, PT, RZ, R31.reuse, RZ, P5, !PT ;
+        /*1a90*/                   IADD3 R56, P5, PT, R105, R30, RZ ;
+        /*1aa0*/              @!P0 LD.E.U16 R124, desc[UR4][R44.64] ;
+        /*1ab0*/                   IADD3.X R57, PT, PT, RZ, R31, RZ, P5, !PT ;
+        /*1ac0*/              @!P0 LD.E.U16 R105, desc[UR4][R62.64] ;
+        /*1ad0*/                   IADD3 R30, P5, PT, R123, R110, RZ ;
+.L_x_38:
+        /*1ae0*/                   LDL.LU R77, [R1+0x5c]                                    (*"SpillRefill"*);
+        /*1af0*/                   IADD3.X R31, PT, PT, RZ, R111.reuse, RZ, P5, !PT ;
+        /*1b00*/                   IADD3 R14, P5, PT, R4, R110.reuse, RZ ;
+        /*1b10*/              @!P0 LD.E.U16 R44, desc[UR4][R26.64] ;
+        /*1b20*/                   IADD3.X R15, PT, PT, RZ, R111, RZ, P5, !PT ;
+        /*1b30*/              @!P0 LD.E.U16 R38, desc[UR4][R48.64] ;
+        /*1b40*/                   IADD3 R22, P5, PT, R22, R110, RZ ;
+.L_x_39:
+        /*1b50*/                   LDL.LU R110, [R1+0x58]                                   (*"SpillRefill"*);
+        /*1b60*/                   IADD3.X R23, PT, PT, RZ, R111, RZ, P5, !PT ;
+.L_x_40:
+        /*1b70*/                   LDL.LU R111, [R1+0x54]                                   (*"SpillRefill"*);
+.L_x_41:
+        /*1b80*/                   LDL.LU R100, [R1+0x50]                                   (*"SpillRefill"*);
+.L_x_42:
+        /*1b90*/                   LDL.LU R101, [R1+0x4c]                                   (*"SpillRefill"*);
+.L_x_43:
+        /*1ba0*/                   LDL.LU R54, [R1+0x48]                                    (*"SpillRefill"*);
+.L_x_44:
+        /*1bb0*/                   LDL.LU R88, [R1+0x44]                                    (*"SpillRefill"*);
+.L_x_45:
+        /*1bc0*/                   LDL.LU R89, [R1+0x40]                                    (*"SpillRefill"*);
+        /*1bd0*/              @!P0 IADD3 R62, P5, PT, R5, R106, RZ ;
+        /*1be0*/                   IADD3 R6, PT, PT, R4, 0xa800, RZ ;
+        /*1bf0*/              @!P0 LD.E.U16 R48, desc[UR4][R36.64] ;
+        /*1c00*/              @!P0 IADD3.X R63, PT, PT, RZ, R107.reuse, RZ, P5, !PT ;
+        /*1c10*/              @!P0 IADD3 R122, P5, PT, R122, R106.reuse, RZ ;
+        /*1c20*/              @!P0 LD.E.U16 R45, desc[UR4][R34.64] ;
+        /*1c30*/              @!P0 IADD3.X R123, PT, PT, RZ, R107, RZ, P5, !PT ;
+        /*1c40*/              @!P0 LD.E.U16 R67, desc[UR4][R62.64] ;
+        /*1c50*/                   IADD3 R80, P5, PT, R6, R106, RZ ;
+        /*1c60*/                   HFMA2 R5, -RZ, RZ, 0, 0 ;
+        /*1c70*/              @!P0 LD.E.U16 R122, desc[UR4][R122.64] ;
+        /*1c80*/                   IADD3.X R81, PT, PT, RZ, R107.reuse, RZ, P5, !PT ;
+        /*1c90*/                   IADD3 R26, P5, PT, R4, R106.reuse, RZ ;
+.L_x_46:
+        /*1ca0*/                   LDL.LU R83, [R1+0x3c]                                    (*"SpillRefill"*);
+        /*1cb0*/                   IADD3.X R27, PT, PT, RZ, R107, RZ, P5, !PT ;
+        /*1cc0*/              @!P0 LD.E.U16 R49, desc[UR4][R32.64] ;
+        /*1cd0*/                   IADD3 R36, P5, PT, R3, R106, RZ ;
+.L_x_47:
+        /*1ce0*/                   LDL.LU R123, [R1+0x38]                                   (*"SpillRefill"*);
+        /*1cf0*/                   IADD3.X R37, PT, PT, RZ, R107, RZ, P5, !PT ;
+        /*1d00*/                   IADD3 R62, P5, PT, R6, R102.reuse, RZ ;
+.L_x_48:
+        /*1d10*/                   LDL.LU R98, [R1+0x34]                                    (*"SpillRefill"*);
+        /*1d20*/                   IADD3.X R63, PT, PT, RZ, R103, RZ, P5, !PT ;
+        /*1d30*/                   LD.E.U16 R106, desc[UR4][R16.64] ;
+        /*1d40*/                   IADD3 R34, P5, PT, R4, R102, RZ ;
+.L_x_49:
+        /*1d50*/                   LDL.LU R107, [R1+0x30]                                   (*"SpillRefill"*);
+        /*1d60*/                   IADD3.X R35, PT, PT, RZ, R103, RZ, P5, !PT ;
+        /*1d70*/              @!P3 SHF.L.U32 R28, R86, 0x10, RZ ;
+.L_x_50:
+        /*1d80*/                   LDL.LU R41, [R1+0x2c]                                    (*"SpillRefill"*);
+        /*1d90*/                   CS2R R16, SRZ ;
+        /*1da0*/                   IADD3 R32, P5, PT, R3, R102, RZ ;
+.L_x_51:
+        /*1db0*/                   LDL.LU R43, [R1+0x24]                                    (*"SpillRefill"*);
+        /*1dc0*/                   HFMA2 R86, -RZ, RZ, 0, 0 ;
+        /*1dd0*/                   MOV R3, RZ ;
+.L_x_52:
+        /*1de0*/                   LDL.LU R76, [R1+0x28]                                    (*"SpillRefill"*);
+        /*1df0*/                   LD.E.U16 R74, desc[UR4][R14.64] ;
+        /*1e00*/              @!P3 SHF.L.U32 R86, R7, 0x10, RZ ;
+        /*1e10*/                   LD.E.U16 R80, desc[UR4][R80.64] ;
+        /*1e20*/                   LD.E.U16 R72, desc[UR4][R58.64] ;
+        /*1e30*/                   MOV R15, RZ ;
+        /*1e40*/                   HFMA2 R20, -RZ, RZ, 0, 0 ;
+        /*1e50*/                   LD.E.U16 R73, desc[UR4][R60.64] ;
+        /*1e60*/                   MOV R81, RZ ;
+        /*1e70*/              @!P3 SHF.L.U32 R81, R0, 0x10, RZ ;
+        /*1e80*/                   LD.E.U16 R90, desc[UR4][R64.64] ;
+        /*1e90*/                   LDC.64 R58, c[0x0][0x388] ;
+        /*1ea0*/                   MOV R69, RZ ;
+        /*1eb0*/                   LD.E.U16 R75, desc[UR4][R30.64] ;
+        /*1ec0*/                   LD.E.U16 R70, desc[UR4][R24.64] ;
+        /*1ed0*/                   LD.E.U16 R6, desc[UR4][R56.64] ;
+        /*1ee0*/                   LD.E.U16 R85, desc[UR4][R62.64] ;
+        /*1ef0*/                   LD.E.U16 R78, desc[UR4][R36.64] ;
+        /*1f00*/                   LD.E.U16 R84, desc[UR4][R34.64] ;
+        /*1f10*/                   LD.E.U16 R79, desc[UR4][R26.64] ;
+        /*1f20*/              @!P4 SHF.L.U32 R16, R77, 0x10, RZ ;
+        /*1f30*/                   LD.E.U16 R14, desc[UR4][R22.64] ;
+.L_x_53:
+        /*1f40*/                   LDL.LU R77, [R1+0x20]                                    (*"SpillRefill"*);
+        /*1f50*/              @!P4 SHF.L.U32 R5, R110, 0x10, RZ ;
+.L_x_54:
+        /*1f60*/                   LDL.LU R110, [R1+0x1c]                                   (*"SpillRefill"*);
+        /*1f70*/              @!P4 SHF.L.U32 R3, R111, 0x10, RZ ;
+.L_x_55:
+        /*1f80*/                   LDL.LU R111, [R1+0x18]                                   (*"SpillRefill"*);
+        /*1f90*/              @!P4 SHF.L.U32 R17, R100, 0x10, RZ ;
+.L_x_56:
+        /*1fa0*/                   LDL.LU R100, [R1+0x14]                                   (*"SpillRefill"*);
+        /*1fb0*/              @!P4 SHF.L.U32 R18, R101, 0x10, RZ ;
+.L_x_57:
+        /*1fc0*/                   LDL.LU R101, [R1+0x10]                                   (*"SpillRefill"*);
+        /*1fd0*/              @!P4 SHF.L.U32 R15, R89, 0x10, RZ ;
+.L_x_58:
+        /*1fe0*/                   LDL.LU R89, [R1+0xc]                                     (*"SpillRefill"*);
+.L_x_59:
+        /*1ff0*/                   LDL.LU R7, [R1+0x94]                                     (*"SpillRefill"*);
+.L_x_60:
+        /*2000*/                   LDL.LU R0, [R1+0x90]                                     (*"SpillRefill"*);
+        /*2010*/                   IADD3.X R33, PT, PT, RZ, R103, RZ, P5, !PT ;
+        /*2020*/              @!P4 SHF.L.U32 R20, R88, 0x10, RZ ;
+        /*2030*/                   HFMA2 R88, -RZ, RZ, 0, 0 ;
+        /*2040*/                   ISETP.LT.U32.AND P5, PT, R2, 0x2a, !P2 ;
+        /*2050*/                   CS2R R60, SRZ ;
+        /*2060*/              @!P2 SHF.L.U32 R69, R113, 0x10, RZ ;
+        /*2070*/                   LD.E.U16 R87, desc[UR4][R32.64] ;
+        /*2080*/              @!P4 SHF.L.U32 R60, R83, 0x10, RZ ;
+        /*2090*/              @!P4 SHF.L.U32 R88, R98, 0x10, RZ ;
+        /*20a0*/                   HFMA2 R98, -RZ, RZ, 0, 0 ;
+        /*20b0*/                   MOV R83, RZ ;
+        /*20c0*/               @P5 SHF.L.U32 R98, R41, 0x10, RZ ;
+        /*20d0*/              @!P4 SHF.L.U32 R83, R107, 0x10, RZ ;
+        /*20e0*/                   MOV R107, RZ ;
+        /*20f0*/               @P5 SHF.L.U32 R107, R43, 0x10, RZ ;
+        /*2100*/                   CS2R R32, SRZ ;
+        /*2110*/              @!P0 SHF.L.U32 R32, R96, 0x10, RZ ;
+        /*2120*/                   CS2R R30, SRZ ;
+        /*2130*/              @!P0 SHF.L.U32 R31, R97, 0x10, RZ ;
+        /*2140*/                   CS2R R24, SRZ ;
+        /*2150*/                   CS2R R64, SRZ ;
+        /*2160*/              @!P0 SHF.L.U32 R64, R52, 0x10, RZ ;
+        /*2170*/              @!P0 SHF.L.U32 R33, R105, 0x10, RZ ;
+        /*2180*/                   CS2R R22, SRZ ;
+        /*2190*/              @!P4 SHF.L.U32 R19, R54, 0x10, RZ ;
+        /*21a0*/                   CS2R R102, SRZ ;
+        /*21b0*/               @P1 SHF.L.U32 R103, R108, 0x10, RZ ;
+        /*21c0*/               @P1 SHF.L.U32 R102, R93, 0x10, RZ ;
+        /*21d0*/                   HFMA2 R93, -RZ, RZ, 0, 0 ;
+        /*21e0*/              @!P0 SHF.L.U32 R93, R66, 0x10, RZ ;
+        /*21f0*/              @!P3 SHF.L.U32 R29, R89, 0x10, RZ ;
+        /*2200*/                   HFMA2 R89, -RZ, RZ, 0, 0 ;
+        /*2210*/                   IMAD R21, R0, 0x19, RZ ;
+        /*2220*/              @!P2 SHF.L.U32 R89, R104, 0x10, RZ ;
+        /*2230*/                   HFMA2 R104, -RZ, RZ, 0, 0 ;
+        /*2240*/                   IMAD.WIDE.U32 R58, R21, 0x2, R58 ;
+        /*2250*/                   LDG.E.U16 R2, desc[UR4][R58.64] ;
+        /*2260*/              @!P2 SHF.L.U32 R104, R112, 0x10, RZ ;
+        /*2270*/                   LDG.E.U16 R112, desc[UR4][R58.64+0x2] ;
+        /*2280*/                   LDG.E.U16 R41, desc[UR4][R58.64+0x4] ;
+        /*2290*/                   LDG.E.U16 R113, desc[UR4][R58.64+0x6] ;
+        /*22a0*/                   LDG.E.U16 R43, desc[UR4][R58.64+0x8] ;
+        /*22b0*/                   LDG.E.U16 R47, desc[UR4][R58.64+0xa] ;
+        /*22c0*/                   LDG.E.U16 R96, desc[UR4][R58.64+0xc] ;
+        /*22d0*/              @!P3 SHF.L.U32 R24, R111, 0x10, RZ ;
+        /*22e0*/                   LDG.E.U16 R97, desc[UR4][R58.64+0xe] ;
+        /*22f0*/                   LDG.E.U16 R111, desc[UR4][R58.64+0x10] ;
+        /*2300*/                   LDG.E.U16 R52, desc[UR4][R58.64+0x12] ;
+        /*2310*/                   MOV R21, RZ ;
+        /*2320*/                   LDG.E.U16 R105, desc[UR4][R58.64+0x14] ;
+        /*2330*/              @!P2 SHF.L.U32 R21, R109, 0x10, RZ ;
+        /*2340*/                   LDG.E.U16 R109, desc[UR4][R58.64+0x16] ;
+        /*2350*/              @!P3 SHF.L.U32 R23, R110, 0x10, RZ ;
+        /*2360*/                   LDG.E.U16 R110, desc[UR4][R58.64+0x18] ;
+        /*2370*/                   LDG.E.U16 R95, desc[UR4][R58.64+0x1a] ;
+        /*2380*/                   LDG.E.U16 R54, desc[UR4][R58.64+0x1c] ;
+        /*2390*/                   LDG.E.U16 R108, desc[UR4][R58.64+0x1e] ;
+        /*23a0*/                   LDG.E.U16 R56, desc[UR4][R58.64+0x20] ;
+        /*23b0*/                   LDG.E.U16 R57, desc[UR4][R58.64+0x22] ;
+        /*23c0*/                   LDG.E.U16 R62, desc[UR4][R58.64+0x24] ;
+        /*23d0*/                   LDG.E.U16 R63, desc[UR4][R58.64+0x26] ;
+        /*23e0*/                   LDG.E.U16 R66, desc[UR4][R58.64+0x28] ;
+        /*23f0*/                   CS2R R36, SRZ ;
+        /*2400*/              @!P0 SHF.L.U32 R36, R39, 0x10, RZ ;
+        /*2410*/              @!P0 SHF.L.U32 R37, R38, 0x10, RZ ;
+        /*2420*/                   CS2R R38, SRZ ;
+        /*2430*/              @!P4 SHF.L.U32 R61, R123, 0x10, RZ ;
+        /*2440*/               @P1 SHF.L.U32 R39, R40, 0x10, RZ ;
+        /*2450*/               @P1 SHF.L.U32 R38, R42, 0x10, RZ ;
+        /*2460*/                   CS2R R34, SRZ ;
+        /*2470*/              @!P0 SHF.L.U32 R30, R91, 0x10, RZ ;
+        /*2480*/              @!P0 SHF.L.U32 R34, R44, 0x10, RZ ;
+        /*2490*/                   SHF.L.U32 R91, R68, 0x10, RZ ;
+        /*24a0*/              @!P0 SHF.L.U32 R35, R45, 0x10, RZ ;
+        /*24b0*/                   SHF.L.U32 R90, R90, 0x10, RZ ;
+        /*24c0*/                   CS2R R26, SRZ ;
+        /*24d0*/              @!P3 SHF.L.U32 R22, R76, 0x10, RZ ;
+        /*24e0*/              @!P3 SHF.L.U32 R26, R77, 0x10, RZ ;
+        /*24f0*/                   CS2R R76, SRZ ;
+        /*2500*/              @!P0 SHF.L.U32 R65, R48, 0x10, RZ ;
+        /*2510*/              @!P3 SHF.L.U32 R76, R121, 0x10, RZ ;
+        /*2520*/                   MOV R94, RZ ;
+        /*2530*/              @!P0 SHF.L.U32 R94, R49, 0x10, RZ ;
+        /*2540*/                   SHF.L.U32 R92, R92, 0x10, RZ ;
+        /*2550*/              @!P3 SHF.L.U32 R77, R82, 0x10, RZ ;
+        /*2560*/                   SHF.L.U32 R99, R99, 0x10, RZ ;
+        /*2570*/              @!P3 SHF.L.U32 R25, R100, 0x10, RZ ;
+        /*2580*/              @!P3 SHF.L.U32 R27, R101, 0x10, RZ ;
+        /*2590*/                   CS2R R100, SRZ ;
+        /*25a0*/               @P6 SHF.L.U32 R100, R120, 0x10, RZ ;
+        /*25b0*/              @!P2 SHF.L.U32 R101, R115, 0x10, RZ ;
+        /*25c0*/                   MOV R82, RZ ;
+        /*25d0*/              @!P2 SHF.L.U32 R82, R118, 0x10, RZ ;
+        /*25e0*/                   MOV R123, R67 ;
+        /*25f0*/                   HFMA2 R67, -RZ, RZ, 0, 0 ;
+        /*2600*/               @P6 SHF.L.U32 R67, R119, 0x10, RZ ;
+        /*2610*/                   SHF.L.U32 R2, R2, 0x10, RZ ;
+        /*2620*/                   SHF.L.U32 R40, R112, 0x10, RZ ;
+        /*2630*/                   FFMA R42, R2, R81, RZ ;
+        /*2640*/                   SHF.L.U32 R41, R41, 0x10, RZ ;
+        /*2650*/                   FFMA R44, R40, R61, R42 ;
+        /*2660*/                   SHF.L.U32 R42, R113, 0x10, RZ ;
+        /*2670*/                   FFMA R45, R41, R91, R44 ;
+        /*2680*/                   SHF.L.U32 R44, R46, 0x10, RZ ;
+        /*2690*/                   SHF.L.U32 R43, R43, 0x10, RZ ;
+        /*26a0*/                   FFMA R46, R42, R90, R45 ;
+        /*26b0*/                   SHF.L.U32 R45, R47, 0x10, RZ ;
+        /*26c0*/                   FFMA R48, R43, R44, R46 ;
+        /*26d0*/                   SHF.L.U32 R46, R96, 0x10, RZ ;
+        /*26e0*/                   FFMA R48, R45, R76, R48 ;
+        /*26f0*/                   SHF.L.U32 R96, R51, 0x10, RZ ;
+        /*2700*/                   SHF.L.U32 R47, R97, 0x10, RZ ;
+        /*2710*/                   FFMA R49, R46, R88, R48 ;
+        /*2720*/                   SHF.L.U32 R97, R50, 0x10, RZ ;
+        /*2730*/                   SHF.L.U32 R48, R111, 0x10, RZ ;
+        /*2740*/                   FFMA R50, R47, R96, R49 ;
+        /*2750*/                   SHF.L.U32 R49, R52, 0x10, RZ ;
+        /*2760*/                   FFMA R51, R48, R97, R50 ;
+        /*2770*/                   SHF.L.U32 R50, R105, 0x10, RZ ;
+        /*2780*/                   FFMA R68, R49, R92, R51 ;
+        /*2790*/                   SHF.L.U32 R51, R109, 0x10, RZ ;
+        /*27a0*/                   FFMA R68, R50, R77, R68 ;
+        /*27b0*/                   SHF.L.U32 R105, R53, 0x10, RZ ;
+        /*27c0*/                   SHF.L.U32 R52, R110, 0x10, RZ ;
+        /*27d0*/                   FFMA R68, R51, R83, R68 ;
+        /*27e0*/                   SHF.L.U32 R53, R95, 0x10, RZ ;
+        /*27f0*/                   FFMA R68, R52, R105, R68 ;
+        /*2800*/                   SHF.L.U32 R95, R55, 0x10, RZ ;
+        /*2810*/                   SHF.L.U32 R54, R54, 0x10, RZ ;
+        /*2820*/                   FFMA R68, R53, R99, R68 ;
+        /*2830*/                   SHF.L.U32 R55, R108, 0x10, RZ ;
+        /*2840*/                   FFMA R68, R54, R95, R68 ;
+        /*2850*/                   SHF.L.U32 R56, R56, 0x10, RZ ;
+        /*2860*/                   FFMA R68, R55, R100, R68 ;
+        /*2870*/                   SHF.L.U32 R57, R57, 0x10, RZ ;
+        /*2880*/                   FFMA R68, R56, R98, R68 ;
+        /*2890*/                   SHF.L.U32 R62, R62, 0x10, RZ ;
+        /*28a0*/                   FFMA R68, R57, R101, R68 ;
+        /*28b0*/                   SHF.L.U32 R63, R63, 0x10, RZ ;
+        /*28c0*/                   FFMA R68, R62, R82, R68 ;
+        /*28d0*/                   SHF.L.U32 R66, R66, 0x10, RZ ;
+        /*28e0*/                   FFMA R68, R63, R89, R68 ;
+        /*28f0*/                   FFMA R110, R66, R67, R68 ;
+        /*2900*/                   FFMA R68, R2, R61, RZ ;
+        /*2910*/                   LDG.E.U16 R67, desc[UR4][R58.64+0x2a] ;
+        /*2920*/                   FFMA R68, R40, R91, R68 ;
+        /*2930*/                   FFMA R68, R41, R90, R68 ;
+        /*2940*/                   FFMA R68, R42, R44, R68 ;
+        /*2950*/                   FFMA R68, R43, R36, R68 ;
+        /*2960*/                   FFMA R68, R45, R88, R68 ;
+        /*2970*/                   FFMA R68, R46, R96, R68 ;
+        /*2980*/                   FFMA R68, R47, R97, R68 ;
+        /*2990*/                   FFMA R68, R48, R92, R68 ;
+        /*29a0*/                   FFMA R68, R49, R64, R68 ;
+        /*29b0*/                   FFMA R68, R50, R83, R68 ;
+        /*29c0*/                   FFMA R68, R51, R105, R68 ;
+        /*29d0*/                   FFMA R68, R52, R99, R68 ;
+        /*29e0*/                   FFMA R68, R53, R95, R68 ;
+        /*29f0*/                   FFMA R68, R54, R94, R68 ;
+        /*2a00*/                   FFMA R68, R55, R98, R68 ;
+        /*2a10*/                   FFMA R68, R56, R101, R68 ;
+        /*2a20*/                   FFMA R68, R57, R82, R68 ;
+        /*2a30*/                   FFMA R68, R62, R89, R68 ;
+        /*2a40*/                   FFMA R68, R63, R102, R68 ;
+        /*2a50*/                   FFMA R109, R66, R107, R68 ;
+        /*2a60*/                   LDG.E.U16 R68, desc[UR4][R58.64+0x2c] ;
+        /*2a70*/                   SHF.L.U32 R67, R67, 0x10, RZ ;
+        /*2a80*/                   FFMA R110, R67, R107, R110 ;
+        /*2a90*/                   FFMA R107, R2, R91, RZ ;
+        /*2aa0*/                   FFMA R107, R40, R90, R107 ;
+        /*2ab0*/                   FFMA R107, R41, R44, R107 ;
+        /*2ac0*/                   FFMA R107, R42, R36, R107 ;
+        /*2ad0*/                   FFMA R107, R43, R37, R107 ;
+        /*2ae0*/                   FFMA R107, R45, R96, R107 ;
+        /*2af0*/                   FFMA R107, R46, R97, R107 ;
+        /*2b00*/                   FFMA R107, R47, R92, R107 ;
+        /*2b10*/                   FFMA R107, R48, R64, R107 ;
+        /*2b20*/                   FFMA R107, R49, R65, R107 ;
+        /*2b30*/                   FFMA R107, R50, R105, R107 ;
+        /*2b40*/                   FFMA R107, R51, R99, R107 ;
+        /*2b50*/                   FFMA R107, R52, R95, R107 ;
+        /*2b60*/                   FFMA R107, R53, R94, R107 ;
+        /*2b70*/                   FFMA R107, R54, R93, R107 ;
+        /*2b80*/                   FFMA R107, R55, R101, R107 ;
+        /*2b90*/                   FFMA R107, R56, R82, R107 ;
+        /*2ba0*/                   FFMA R107, R57, R89, R107 ;
+        /*2bb0*/                   FFMA R107, R62, R102, R107 ;
+        /*2bc0*/                   SHF.L.U32 R68, R68, 0x10, RZ ;
+        /*2bd0*/                   FFMA R108, R63, R103, R107 ;
+        /*2be0*/                   FFMA R107, R67, R69.reuse, R109 ;
+        /*2bf0*/                   LDG.E.U16 R109, desc[UR4][R58.64+0x30] ;
+        /*2c00*/                   FFMA R108, R66, R69.reuse, R108 ;
+        /*2c10*/                   FFMA R110, R68, R69, R110 ;
+        /*2c20*/                   LDG.E.U16 R69, desc[UR4][R58.64+0x2e] ;
+        /*2c30*/                   SHF.L.U32 R59, R71, 0x10, RZ ;
+        /*2c40*/                   SHF.L.U32 R58, R70, 0x10, RZ ;
+        /*2c50*/                   FFMA R71, R2, R59, RZ ;
+        /*2c60*/                   SHF.L.U32 R70, R106, 0x10, RZ ;
+        /*2c70*/                   FFMA R71, R40, R58, R71 ;
+        /*2c80*/                   FFMA R71, R41, R70, R71 ;
+        /*2c90*/                   FFMA R71, R42, R34, R71 ;
+        /*2ca0*/                   FFMA R71, R43, R35, R71 ;
+        /*2cb0*/                   FFMA R71, R45, R91, R71 ;
+        /*2cc0*/                   FFMA R71, R46, R90, R71 ;
+        /*2cd0*/                   FFMA R71, R47, R44, R71 ;
+        /*2ce0*/                   FFMA R71, R48, R36, R71 ;
+        /*2cf0*/                   FFMA R71, R49, R37, R71 ;
+        /*2d00*/                   FFMA R71, R50, R96, R71 ;
+        /*2d10*/                   FFMA R71, R51, R97, R71 ;
+        /*2d20*/                   FFMA R71, R52, R92, R71 ;
+        /*2d30*/                   FFMA R71, R53, R64, R71 ;
+        /*2d40*/                   FFMA R71, R54, R65, R71 ;
+        /*2d50*/                   FFMA R71, R55, R105, R71 ;
+        /*2d60*/                   FFMA R71, R56, R99, R71 ;
+        /*2d70*/                   FFMA R71, R57, R95, R71 ;
+        /*2d80*/                   FFMA R71, R62, R94, R71 ;
+        /*2d90*/                   FFMA R71, R63, R93, R71 ;
+        /*2da0*/                   FFMA R71, R66, R101, R71 ;
+        /*2db0*/                   FFMA R71, R67, R82, R71 ;
+        /*2dc0*/                   FFMA R106, R68, R89, R71 ;
+        /*2dd0*/                   MOV R121, R123 ;
+        /*2de0*/                   SHF.L.U32 R71, R109, 0x10, RZ ;
+        /*2df0*/                   SHF.L.U32 R69, R69, 0x10, RZ ;
+        /*2e00*/                   FFMA R106, R69, R102, R106 ;
+        /*2e10*/                   FFMA R106, R71, R103, R106 ;
+        /*2e20*/                   FFMA R103, R2, R60, RZ ;
+        /*2e30*/                   FFMA R103, R40, R59, R103 ;
+        /*2e40*/                   FFMA R103, R41, R58, R103 ;
+        /*2e50*/                   FFMA R103, R42, R70, R103 ;
+        /*2e60*/                   FFMA R103, R43, R34, R103 ;
+        /*2e70*/                   FFMA R103, R45, R61, R103 ;
+        /*2e80*/                   FFMA R103, R46, R91, R103 ;
+        /*2e90*/                   FFMA R103, R47, R90, R103 ;
+        /*2ea0*/                   FFMA R103, R48, R44, R103 ;
+        /*2eb0*/                   FFMA R103, R49, R36, R103 ;
+        /*2ec0*/                   FFMA R103, R50, R88, R103 ;
+        /*2ed0*/                   FFMA R103, R51, R96, R103 ;
+        /*2ee0*/                   FFMA R103, R52, R97, R103 ;
+        /*2ef0*/                   FFMA R103, R53, R92, R103 ;
+        /*2f00*/                   FFMA R103, R54, R64, R103 ;
+        /*2f10*/                   FFMA R103, R55, R83, R103 ;
+        /*2f20*/                   FFMA R103, R56, R105, R103 ;
+        /*2f30*/                   FFMA R103, R57, R99, R103 ;
+        /*2f40*/                   FFMA R103, R62, R95, R103 ;
+        /*2f50*/                   FFMA R103, R63, R94, R103 ;
+        /*2f60*/                   FFMA R103, R66, R98, R103 ;
+        /*2f70*/                   FFMA R103, R67, R101, R103 ;
+        /*2f80*/                   FFMA R103, R68, R82, R103 ;
+        /*2f90*/                   FFMA R103, R69, R89, R103 ;
+        /*2fa0*/                   FFMA R123, R71, R102, R103 ;
+        /*2fb0*/                   FFMA R102, R2, R86, RZ ;
+        /*2fc0*/                   FFMA R102, R40, R60, R102 ;
+        /*2fd0*/                   FFMA R102, R41, R59, R102 ;
+        /*2fe0*/                   FFMA R102, R42, R58, R102 ;
+        /*2ff0*/                   FFMA R102, R43, R70, R102 ;
+        /*3000*/                   FFMA R102, R45, R81, R102 ;
+        /*3010*/                   FFMA R102, R46, R61, R102 ;
+        /*3020*/                   FFMA R102, R47, R91, R102 ;
+        /*3030*/                   FFMA R102, R48, R90, R102 ;
+        /*3040*/                   FFMA R102, R49, R44, R102 ;
+        /*3050*/                   FFMA R102, R50, R76, R102 ;
+        /*3060*/                   FFMA R102, R51, R88, R102 ;
+        /*3070*/                   FFMA R102, R52, R96, R102 ;
+        /*3080*/                   FFMA R102, R53, R97, R102 ;
+        /*3090*/                   FFMA R102, R54, R92, R102 ;
+        /*30a0*/                   FFMA R102, R55, R77, R102 ;
+        /*30b0*/                   FFMA R102, R56, R83, R102 ;
+        /*30c0*/                   FFMA R102, R57, R105, R102 ;
+        /*30d0*/                   FFMA R102, R62, R99, R102 ;
+        /*30e0*/                   FFMA R102, R63, R95, R102 ;
+        /*30f0*/                   FFMA R102, R66, R100, R102 ;
+        /*3100*/                   FFMA R102, R67, R98, R102 ;
+        /*3110*/                   FFMA R98, R2, R29, RZ ;
+        /*3120*/                   SHF.L.U32 R6, R6, 0x10, RZ ;
+        /*3130*/                   FFMA R98, R40, R15, R98 ;
+        /*3140*/                   SHF.L.U32 R72, R72, 0x10, RZ ;
+        /*3150*/                   FFMA R98, R41, R6, R98 ;
+        /*3160*/                   SHF.L.U32 R73, R73, 0x10, RZ ;
+        /*3170*/                   FFMA R98, R42, R72, R98 ;
+        /*3180*/                   FFMA R98, R43, R73, R98 ;
+        /*3190*/                   FFMA R98, R45, R86, R98 ;
+        /*31a0*/                   FFMA R98, R46, R60, R98 ;
+        /*31b0*/                   FFMA R98, R47, R59, R98 ;
+        /*31c0*/                   FFMA R98, R48, R58, R98 ;
+        /*31d0*/                   FFMA R98, R49, R70, R98 ;
+        /*31e0*/                   FFMA R98, R50, R81, R98 ;
+        /*31f0*/                   FFMA R98, R51, R61, R98 ;
+        /*3200*/                   FFMA R98, R52, R91, R98 ;
+        /*3210*/                   FFMA R98, R53, R90, R98 ;
+        /*3220*/                   FFMA R98, R54, R44, R98 ;
+        /*3230*/                   FFMA R98, R55, R76, R98 ;
+        /*3240*/                   FFMA R98, R56, R88, R98 ;
+        /*3250*/                   FFMA R98, R57, R96, R98 ;
+        /*3260*/                   FFMA R98, R62, R97, R98 ;
+        /*3270*/                   FFMA R98, R63, R92, R98 ;
+        /*3280*/                   FFMA R98, R66, R77, R98 ;
+        /*3290*/                   FFMA R77, R2, R28, RZ ;
+        /*32a0*/                   SHF.L.U32 R14, R14, 0x10, RZ ;
+        /*32b0*/                   FFMA R77, R40, R20, R77 ;
+        /*32c0*/                   SHF.L.U32 R74, R74, 0x10, RZ ;
+        /*32d0*/                   FFMA R77, R41, R14, R77 ;
+        /*32e0*/                   SHF.L.U32 R75, R75, 0x10, RZ ;
+        /*32f0*/                   FFMA R77, R42, R74, R77 ;
+        /*3300*/                   FFMA R77, R43, R75, R77 ;
+        /*3310*/                   FFMA R77, R45, R29, R77 ;
+        /*3320*/                   FFMA R77, R46, R15, R77 ;
+        /*3330*/                   FFMA R77, R47, R6, R77 ;
+        /*3340*/                   FFMA R77, R48, R72, R77 ;
+        /*3350*/                   FFMA R77, R49, R73, R77 ;
+        /*3360*/                   FFMA R77, R50, R86, R77 ;
+        /*3370*/                   FFMA R77, R51, R60, R77 ;
+        /*3380*/                   FFMA R77, R52, R59, R77 ;
+        /*3390*/                   FFMA R77, R53, R58, R77 ;
+        /*33a0*/                   FFMA R77, R54, R70, R77 ;
+        /*33b0*/                   FFMA R77, R55, R81, R77 ;
+        /*33c0*/                   FFMA R77, R56, R61, R77 ;
+        /*33d0*/                   FFMA R77, R57, R91, R77 ;
+        /*33e0*/                   FFMA R77, R62, R90, R77 ;
+        /*33f0*/                   FFMA R77, R63, R44, R77 ;
+        /*3400*/                   FFMA R101, R68, R101, R102 ;
+        /*3410*/                   FFMA R100, R66, R76, R77 ;
+        /*3420*/                   CS2R R76, SRZ ;
+        /*3430*/              @!P0 SHF.L.U32 R77, R121, 0x10, RZ ;
+        /*3440*/                   FFMA R121, R69, R82, R101 ;
+        /*3450*/                   FFMA R82, R2, R27, RZ ;
+        /*3460*/                   SHF.L.U32 R78, R78, 0x10, RZ ;
+        /*3470*/                   FFMA R82, R40, R19, R82 ;
+        /*3480*/                   FFMA R101, R41, R78, R82 ;
+        /*3490*/                   FFMA R82, R2, R15, RZ ;
+        /*34a0*/                   FFMA R82, R40, R6, R82 ;
+        /*34b0*/                   FFMA R82, R41, R72, R82 ;
+        /*34c0*/                   FFMA R82, R42, R73, R82 ;
+        /*34d0*/                   FFMA R82, R43, R32, R82 ;
+        /*34e0*/                   FFMA R82, R45, R60, R82 ;
+        /*34f0*/                   FFMA R82, R46, R59, R82 ;
+        /*3500*/                   FFMA R82, R47, R58, R82 ;
+        /*3510*/                   FFMA R82, R48, R70, R82 ;
+        /*3520*/                   FFMA R82, R49, R34, R82 ;
+        /*3530*/                   FFMA R82, R50, R61, R82 ;
+        /*3540*/                   FFMA R82, R51, R91, R82 ;
+        /*3550*/                   FFMA R82, R52, R90, R82 ;
+        /*3560*/                   FFMA R82, R53, R44, R82 ;
+        /*3570*/                   FFMA R82, R54, R36, R82 ;
+        /*3580*/                   FFMA R82, R55, R88, R82 ;
+        /*3590*/                   FFMA R82, R56, R96, R82 ;
+        /*35a0*/                   FFMA R82, R57, R97, R82 ;
+        /*35b0*/                   FFMA R82, R62, R92, R82 ;
+        /*35c0*/                   FFMA R121, R71, R89, R121 ;
+        /*35d0*/                   FFMA R89, R2, R20, RZ ;
+        /*35e0*/                   FFMA R102, R63, R64, R82 ;
+        /*35f0*/                   FFMA R98, R67, R83.reuse, R98 ;
+        /*3600*/                   FFMA R89, R40, R14, R89 ;
+        /*3610*/                   FFMA R102, R66, R83, R102 ;
+        /*3620*/                   FFMA R83, R2, R6, RZ ;
+        /*3630*/                   FFMA R89, R41, R74, R89 ;
+        /*3640*/                   FFMA R83, R40, R72, R83 ;
+        /*3650*/                   FFMA R89, R42, R75, R89 ;
+        /*3660*/                   FFMA R83, R41, R73, R83 ;
+        /*3670*/                   FFMA R89, R43, R30, R89 ;
+        /*3680*/                   FFMA R83, R42, R32, R83 ;
+        /*3690*/                   FFMA R89, R45, R15, R89 ;
+        /*36a0*/                   FFMA R83, R43, R33, R83 ;
+        /*36b0*/                   FFMA R89, R46, R6, R89 ;
+        /*36c0*/                   FFMA R83, R45, R59, R83 ;
+        /*36d0*/                   FFMA R89, R47, R72, R89 ;
+        /*36e0*/                   FFMA R83, R46, R58, R83 ;
+        /*36f0*/                   FFMA R89, R48, R73, R89 ;
+        /*3700*/                   FFMA R83, R47, R70, R83 ;
+        /*3710*/                   FFMA R89, R49, R32, R89 ;
+        /*3720*/                   FFMA R83, R48, R34, R83 ;
+        /*3730*/                   FFMA R89, R50, R60, R89 ;
+        /*3740*/                   FFMA R83, R49, R35, R83 ;
+        /*3750*/                   FFMA R89, R51, R59, R89 ;
+        /*3760*/                   FFMA R83, R50, R91, R83 ;
+        /*3770*/                   FFMA R89, R52, R58, R89 ;
+        /*3780*/                   FFMA R83, R51, R90, R83 ;
+        /*3790*/                   FFMA R89, R53, R70, R89 ;
+        /*37a0*/                   FFMA R83, R52, R44, R83 ;
+        /*37b0*/                   FFMA R89, R54, R34, R89 ;
+        /*37c0*/                   FFMA R83, R53, R36, R83 ;
+        /*37d0*/                   FFMA R89, R55, R61, R89 ;
+        /*37e0*/                   FFMA R83, R54, R37, R83 ;
+        /*37f0*/                   FFMA R89, R56, R91, R89 ;
+        /*3800*/                   FFMA R83, R55, R96, R83 ;
+        /*3810*/                   FFMA R89, R57, R90, R89 ;
+        /*3820*/                   FFMA R83, R56, R97, R83 ;
+        /*3830*/                   FFMA R89, R62, R44, R89 ;
+        /*3840*/                   FFMA R83, R57, R92, R83 ;
+        /*3850*/                   FFMA R89, R63, R36, R89 ;
+        /*3860*/                   FFMA R83, R62, R64, R83 ;
+.L_x_61:
+        /*3870*/                   STL [R1+0x4], R106                                       (*"SpillRefill"*);
+        /*3880*/                   FFMA R89, R66, R88.reuse, R89 ;
+        /*3890*/                   FFMA R103, R67, R88, R100 ;
+        /*38a0*/                   FFMA R83, R63, R65, R83 ;
+        /*38b0*/                   FFMA R88, R67, R105.reuse, R102 ;
+        /*38c0*/                   FFMA R102, R2, R14, RZ ;
+        /*38d0*/                   FFMA R100, R66, R105.reuse, R83 ;
+        /*38e0*/                   FFMA R106, R68, R105, R98 ;
+        /*38f0*/                   FFMA R98, R2, R25, RZ ;
+        /*3900*/                   SHF.L.U32 R83, R87, 0x10, RZ ;
+        /*3910*/                   FFMA R87, R40, R74, R102 ;
+        /*3920*/                   FFMA R98, R40, R18, R98 ;
+        /*3930*/                   SHF.L.U32 R84, R84, 0x10, RZ ;
+        /*3940*/                   FFMA R87, R41.reuse, R75, R87 ;
+        /*3950*/                   FFMA R98, R41, R83, R98 ;
+        /*3960*/                   SHF.L.U32 R85, R85, 0x10, RZ ;
+        /*3970*/                   FFMA R87, R42.reuse, R30, R87 ;
+        /*3980*/                   FFMA R98, R42, R84, R98 ;
+        /*3990*/                   FFMA R87, R43, R31, R87 ;
+        /*39a0*/                   FFMA R98, R43, R85, R98 ;
+        /*39b0*/                   FFMA R87, R45.reuse, R6, R87 ;
+        /*39c0*/                   FFMA R98, R45, R27, R98 ;
+        /*39d0*/                   FFMA R87, R46.reuse, R72, R87 ;
+        /*39e0*/                   FFMA R98, R46, R19, R98 ;
+        /*39f0*/                   SHF.L.U32 R79, R79, 0x10, RZ ;
+        /*3a00*/                   FFMA R87, R47, R73, R87 ;
+        /*3a10*/                   FFMA R98, R47, R78, R98 ;
+        /*3a20*/                   SHF.L.U32 R80, R80, 0x10, RZ ;
+        /*3a30*/                   FFMA R101, R42, R79.reuse, R101 ;
+        /*3a40*/                   FFMA R87, R48.reuse, R32, R87 ;
+        /*3a50*/                   FFMA R98, R48, R79, R98 ;
+        /*3a60*/                   FFMA R101, R43, R80.reuse, R101 ;
+        /*3a70*/                   FFMA R87, R49.reuse, R33, R87 ;
+        /*3a80*/                   FFMA R98, R49, R80, R98 ;
+        /*3a90*/                   FFMA R101, R45, R28.reuse, R101 ;
+        /*3aa0*/                   FFMA R87, R50.reuse, R59, R87 ;
+        /*3ab0*/                   FFMA R98, R50, R28, R98 ;
+        /*3ac0*/                   FFMA R101, R46, R20, R101 ;
+        /*3ad0*/                   FFMA R87, R51.reuse, R58, R87 ;
+        /*3ae0*/                   FFMA R98, R51, R20, R98 ;
+        /*3af0*/                   FFMA R101, R47, R14, R101 ;
+        /*3b00*/                   FFMA R87, R52.reuse, R70, R87 ;
+        /*3b10*/                   FFMA R98, R52, R14, R98 ;
+        /*3b20*/                   FFMA R101, R48, R74, R101 ;
+        /*3b30*/                   FFMA R87, R53.reuse, R34, R87 ;
+        /*3b40*/                   FFMA R98, R53, R74, R98 ;
+        /*3b50*/                   FFMA R101, R49, R75, R101 ;
+        /*3b60*/                   FFMA R87, R54.reuse, R35, R87 ;
+        /*3b70*/                   FFMA R98, R54, R75, R98 ;
+        /*3b80*/                   FFMA R101, R50, R29, R101 ;
+        /*3b90*/                   FFMA R87, R55.reuse, R91, R87 ;
+        /*3ba0*/                   FFMA R98, R55, R29, R98 ;
+        /*3bb0*/                   FFMA R101, R51, R15.reuse, R101 ;
+        /*3bc0*/                   FFMA R87, R56.reuse, R90, R87 ;
+        /*3bd0*/                   FFMA R98, R56, R15, R98 ;
+        /*3be0*/                   FFMA R101, R52, R6, R101 ;
+        /*3bf0*/                   FFMA R87, R57.reuse, R44, R87 ;
+        /*3c00*/                   FFMA R98, R57, R6, R98 ;
+        /*3c10*/                   FFMA R101, R53, R72, R101 ;
+        /*3c20*/                   FFMA R87, R62.reuse, R36, R87 ;
+        /*3c30*/                   FFMA R98, R62, R72, R98 ;
+        /*3c40*/                   FFMA R101, R54, R73, R101 ;
+        /*3c50*/                   FFMA R87, R63.reuse, R37, R87 ;
+        /*3c60*/                   FFMA R98, R63, R73, R98 ;
+        /*3c70*/                   FFMA R101, R55, R86, R101 ;
+        /*3c80*/                   FFMA R102, R66.reuse, R96, R87 ;
+        /*3c90*/                   FFMA R98, R66, R86, R98 ;
+        /*3ca0*/                   FFMA R86, R67, R96, R89 ;
+        /*3cb0*/                   FFMA R87, R2.reuse, R19, RZ ;
+        /*3cc0*/                   FFMA R89, R2, R78, RZ ;
+        /*3cd0*/                   FFMA R87, R40.reuse, R78, R87 ;
+        /*3ce0*/                   FFMA R89, R40, R79, R89 ;
+        /*3cf0*/                   FFMA R87, R41.reuse, R79, R87 ;
+        /*3d00*/                   FFMA R89, R41, R80.reuse, R89 ;
+        /*3d10*/              @!P0 SHF.L.U32 R76, R122, 0x10, RZ ;
+        /*3d20*/                   FFMA R87, R42.reuse, R80, R87 ;
+        /*3d30*/                   FFMA R89, R42, R77, R89 ;
+        /*3d40*/                   FFMA R87, R43.reuse, R77, R87 ;
+        /*3d50*/                   FFMA R89, R43, R76, R89 ;
+        /*3d60*/                   FFMA R87, R45.reuse, R20, R87 ;
+        /*3d70*/                   FFMA R89, R45, R14, R89 ;
+        /*3d80*/                   FFMA R87, R46.reuse, R14, R87 ;
+        /*3d90*/                   FFMA R89, R46, R74, R89 ;
+        /*3da0*/                   FFMA R87, R47.reuse, R74, R87 ;
+        /*3db0*/                   FFMA R89, R47, R75, R89 ;
+        /*3dc0*/                   FFMA R87, R48.reuse, R75, R87 ;
+        /*3dd0*/                   FFMA R89, R48, R30, R89 ;
+        /*3de0*/                   FFMA R87, R49.reuse, R30, R87 ;
+        /*3df0*/                   FFMA R89, R49, R31, R89 ;
+        /*3e00*/                   FFMA R87, R50.reuse, R15, R87 ;
+        /*3e10*/                   FFMA R89, R50, R6, R89 ;
+        /*3e20*/                   FFMA R87, R51.reuse, R6, R87 ;
+        /*3e30*/                   FFMA R89, R51, R72, R89 ;
+        /*3e40*/                   FFMA R87, R52.reuse, R72, R87 ;
+        /*3e50*/                   FFMA R89, R52, R73, R89 ;
+        /*3e60*/                   FFMA R87, R53.reuse, R73, R87 ;
+        /*3e70*/                   FFMA R89, R53, R32, R89 ;
+        /*3e80*/                   FFMA R87, R54.reuse, R32, R87 ;
+        /*3e90*/                   FFMA R89, R54, R33, R89 ;
+        /*3ea0*/                   FFMA R101, R56.reuse, R60.reuse, R101 ;
+        /*3eb0*/                   FFMA R87, R55.reuse, R60, R87 ;
+        /*3ec0*/                   FFMA R89, R55, R59.reuse, R89 ;
+        /*3ed0*/                   FFMA R101, R57, R59.reuse, R101 ;
+        /*3ee0*/                   FFMA R87, R56.reuse, R59, R87 ;
+        /*3ef0*/                   FFMA R89, R56, R58.reuse, R89 ;
+        /*3f00*/                   FFMA R101, R62, R58, R101 ;
+        /*3f10*/                   FFMA R87, R57.reuse, R58, R87 ;
+        /*3f20*/                   FFMA R89, R57, R70.reuse, R89 ;
+        /*3f30*/                   FFMA R101, R63.reuse, R70.reuse, R101 ;
+        /*3f40*/                   FFMA R87, R62.reuse, R70, R87 ;
+        /*3f50*/                   FFMA R89, R62, R34, R89 ;
+        /*3f60*/                   FFMA R103, R68, R96, R103 ;
+        /*3f70*/                   FFMA R101, R66, R81, R101 ;
+        /*3f80*/                   FFMA R87, R63.reuse, R34, R87 ;
+        /*3f90*/                   FFMA R96, R63, R35, R89 ;
+        /*3fa0*/                   FFMA R89, R2, R18, RZ ;
+        /*3fb0*/                   FFMA R87, R66, R61.reuse, R87 ;
+        /*3fc0*/                   FFMA R61, R67.reuse, R61, R101 ;
+        /*3fd0*/                   FFMA R89, R40, R83, R89 ;
+        /*3fe0*/                   FFMA R96, R66, R91.reuse, R96 ;
+        /*3ff0*/                   FFMA R87, R67, R91.reuse, R87 ;
+        /*4000*/                   FFMA R61, R68, R91, R61 ;
+        /*4010*/                   FFMA R91, R41, R84.reuse, R89 ;
+        /*4020*/                   FFMA R89, R2, R83, RZ ;
+        /*4030*/                   HFMA2 R81, -RZ, RZ, 0, 0 ;
+        /*4040*/                   MOV R82, RZ ;
+        /*4050*/                   FFMA R89, R40, R84, R89 ;
+        /*4060*/              @!P0 SHF.L.U32 R82, R13, 0x10, RZ ;
+        /*4070*/                   FFMA R91, R42, R85, R91 ;
+        /*4080*/                   FFMA R89, R41, R85, R89 ;
+        /*4090*/              @!P0 SHF.L.U32 R81, R124, 0x10, RZ ;
+        /*40a0*/                   FFMA R91, R43, R82, R91 ;
+        /*40b0*/                   FFMA R108, R67, R104, R108 ;
+        /*40c0*/                   FFMA R89, R42, R82, R89 ;
+        /*40d0*/                   FFMA R107, R68.reuse, R104, R107 ;
+        /*40e0*/                   FFMA R91, R45, R19, R91 ;
+        /*40f0*/                   FFMA R98, R67, R60, R98 ;
+        /*4100*/                   FFMA R89, R43, R81, R89 ;
+        /*4110*/                   FFMA R105, R68, R99, R88 ;
+        /*4120*/                   FFMA R91, R46, R78.reuse, R91 ;
+        /*4130*/                   FFMA R101, R68.reuse, R97, R86 ;
+        /*4140*/                   FFMA R89, R45, R78, R89 ;
+        /*4150*/                   FFMA R87, R68, R90, R87 ;
+        /*4160*/                   FFMA R91, R47, R79.reuse, R91 ;
+        /*4170*/                   IADD3 R115, PT, PT, R4, 0xa800, RZ ;
+        /*4180*/                   FFMA R89, R46, R79, R89 ;
+        /*4190*/                   IMAD R109, R8, 0x1f800, RZ ;
+        /*41a0*/                   FFMA R91, R48.reuse, R80.reuse, R91 ;
+        /*41b0*/                   FFMA R100, R67, R99, R100 ;
+        /*41c0*/                   FFMA R89, R47, R80, R89 ;
+        /*41d0*/                   FFMA R102, R67, R97, R102 ;
+        /*41e0*/                   FFMA R91, R49, R77, R91 ;
+        /*41f0*/                   FFMA R103, R69.reuse, R97, R103 ;
+        /*4200*/                   FFMA R89, R48, R77, R89 ;
+        /*4210*/                   FFMA R106, R69, R99, R106 ;
+        /*4220*/                   FFMA R91, R50, R20, R91 ;
+.L_x_62:
+        /*4230*/                   LDL.LU R124, [R1+0x8c]                                   (*"SpillRefill"*);
+        /*4240*/                   FFMA R89, R49, R76, R89 ;
+        /*4250*/                   FFMA R91, R51, R14, R91 ;
+        /*4260*/                   FFMA R104, R69, R104, R110 ;
+        /*4270*/                   FFMA R89, R50, R14, R89 ;
+        /*4280*/                   LDC.64 R110, c[0x0][0x380] ;
+        /*4290*/                   FFMA R91, R52.reuse, R74, R91 ;
+        /*42a0*/                   FFMA R86, R67, R90, R96 ;
+        /*42b0*/                   FFMA R89, R51, R74, R89 ;
+        /*42c0*/                   FFMA R88, R69, R90, R61 ;
+        /*42d0*/                   FFMA R91, R53, R75, R91 ;
+        /*42e0*/                   FFMA R105, R69.reuse, R95, R105 ;
+        /*42f0*/                   FFMA R89, R52, R75, R89 ;
+        /*4300*/                   FFMA R101, R69, R92, R101 ;
+        /*4310*/                   FFMA R91, R54, R30, R91 ;
+        /*4320*/                   FFMA R112, R71, R92, R103 ;
+        /*4330*/                   FFMA R89, R53, R30, R89 ;
+        /*4340*/                   HFMA2 R99, -RZ, RZ, 0, 0 ;
+        /*4350*/                   FFMA R91, R55, R15, R91 ;
+        /*4360*/                   FFMA R118, R71, R95, R106 ;
+        /*4370*/                   FFMA R89, R54, R31, R89 ;
+.L_x_63:
+        /*4380*/                   LDL.LU R13, [R1+0x88]                                    (*"SpillRefill"*);
+        /*4390*/                   FFMA R91, R56.reuse, R6.reuse, R91 ;
+        /*43a0*/                   FFMA R89, R55, R6, R89 ;
+        /*43b0*/                   FFMA R91, R57, R72.reuse, R91 ;
+        /*43c0*/                   FFMA R89, R56, R72, R89 ;
+        /*43d0*/                   FFMA R91, R62.reuse, R73.reuse, R91 ;
+        /*43e0*/                   FFMA R89, R57, R73, R89 ;
+        /*43f0*/                   FFMA R91, R63.reuse, R32.reuse, R91 ;
+        /*4400*/                   FFMA R89, R62, R32, R89 ;
+        /*4410*/                   FFMA R91, R66, R60, R91 ;
+        /*4420*/                   FFMA R89, R63, R33, R89 ;
+        /*4430*/                   IMAD.WIDE.U32 R110, R0, 0x2, R110 ;
+        /*4440*/                   FFMA R60, R67, R59.reuse, R91 ;
+        /*4450*/                   FFMA R91, R68, R59.reuse, R98 ;
+        /*4460*/                   FFMA R89, R66, R59, R89 ;
+        /*4470*/                   IADD3 R59, PT, PT, R7, 0x7e, RZ ;
+        /*4480*/                   FFMA R90, R68, R58.reuse, R60 ;
+        /*4490*/                   FFMA R91, R69, R58.reuse, R91 ;
+        /*44a0*/                   FFMA R89, R67, R58, R89 ;
+        /*44b0*/                   IMAD.WIDE R58, R59, 0xa800, R110 ;
+        /*44c0*/                   IADD3 R60, P1, PT, R115, R58, RZ ;
+        /*44d0*/                   IADD3.X R61, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*44e0*/                   LD.E.U16 R96, desc[UR4][R60.64] ;
+        /*44f0*/                   IADD3 R60, P1, PT, R4, R58, RZ ;
+        /*4500*/                   IADD3.X R61, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*4510*/                   IADD3 R58, P1, PT, R109, R58, RZ ;
+        /*4520*/                   LD.E.U16 R97, desc[UR4][R60.64] ;
+        /*4530*/                   IADD3.X R59, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*4540*/                   LD.E.U16 R98, desc[UR4][R58.64] ;
+        /*4550*/                   FFMA R58, R68, R95, R100 ;
+        /*4560*/                   IADD3 R59, PT, PT, R7, 0x54, RZ ;
+        /*4570*/                   FFMA R58, R69, R94, R58 ;
+        /*4580*/                   FFMA R120, R71, R93, R58 ;
+        /*4590*/                   IMAD.WIDE R58, R59, 0xa800, R110 ;
+        /*45a0*/                   IADD3 R60, P1, PT, R115, R58, RZ ;
+        /*45b0*/                   IADD3.X R61, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*45c0*/                   LD.E.U16 R93, desc[UR4][R60.64] ;
+        /*45d0*/                   IADD3 R60, P1, PT, R4, R58, RZ ;
+        /*45e0*/                   IADD3.X R61, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*45f0*/                   IADD3 R58, P1, PT, R109, R58, RZ ;
+        /*4600*/                   IADD3.X R59, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*4610*/                   FFMA R119, R71, R94, R105 ;
+        /*4620*/                   LD.E.U16 R94, desc[UR4][R60.64] ;
+        /*4630*/                   LD.E.U16 R105, desc[UR4][R58.64] ;
+        /*4640*/                   FFMA R58, R68, R92, R102 ;
+        /*4650*/                   IADD3 R59, PT, PT, R7, 0x2a, RZ ;
+        /*4660*/                   FFMA R58, R69, R64, R58 ;
+        /*4670*/                   FFMA R115, R71, R65, R58 ;
+        /*4680*/                   IMAD.WIDE R58, R59, 0xa800, R110 ;
+        /*4690*/                   IADD3 R65, PT, PT, R4, 0xa800, RZ ;
+        /*46a0*/                   IADD3 R60, P1, PT, R65, R58, RZ ;
+        /*46b0*/                   IADD3.X R61, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*46c0*/                   LD.E.U16 R92, desc[UR4][R60.64] ;
+        /*46d0*/                   HFMA2 R95, -RZ, RZ, 0, 0 ;
+        /*46e0*/                   FFMA R113, R71, R64, R101 ;
+        /*46f0*/                   IADD3 R60, P1, PT, R4, R58, RZ ;
+        /*4700*/                   IADD3.X R61, PT, PT, RZ, R59.reuse, RZ, P1, !PT ;
+        /*4710*/                   IADD3 R58, P1, PT, R109, R58, RZ ;
+        /*4720*/                   HFMA2 R106, -RZ, RZ, 0, 0 ;
+        /*4730*/                   LD.E.U16 R101, desc[UR4][R60.64] ;
+        /*4740*/                   IADD3.X R59, PT, PT, RZ, R59, RZ, P1, !PT ;
+        /*4750*/              @!P0 SHF.L.U32 R99, R12, 0x10, RZ ;
+        /*4760*/                   MOV R100, RZ ;
+.L_x_64:
+        /*4770*/                   LDL.LU R12, [R1+0x84]                                    (*"SpillRefill"*);
+        /*4780*/              @!P0 SHF.L.U32 R100, R125, 0x10, RZ ;
+        /*4790*/                   IMAD.WIDE R60, R7, 0xa800, R110 ;
+.L_x_65:
+        /*47a0*/                   LDL.LU R125, [R1+0x80]                                   (*"SpillRefill"*);
+        /*47b0*/              @!P0 SHF.L.U32 R95, R11, 0x10, RZ ;
+        /*47c0*/                   MOV R102, RZ ;
+        /*47d0*/                   LD.E.U16 R103, desc[UR4][R58.64] ;
+        /*47e0*/              @!P0 SHF.L.U32 R102, R10, 0x10, RZ ;
+        /*47f0*/                   IADD3 R64, P2, PT, R4, R60, RZ ;
+.L_x_66:
+        /*4800*/                   LDL.LU R11, [R1+0x7c]                                    (*"SpillRefill"*);
+        /*4810*/              @!P0 SHF.L.U32 R106, R9, 0x10, RZ ;
+        /*4820*/                   IMAD R8, R8, 0x3, R7 ;
+.L_x_67:
+        /*4830*/                   LDL.LU R10, [R1+0x78]                                    (*"SpillRefill"*);
+        /*4840*/                   IADD3 R58, P1, PT, R65, R60.reuse, RZ ;
+        /*4850*/                   IADD3 R60, P3, PT, R109, R60, RZ ;
+.L_x_68:
+        /*4860*/                   LDL.LU R122, [R1]                                        (*"SpillRefill"*);
+        /*4870*/                   HFMA2 R109, -RZ, RZ, 0, 0 ;
+        /*4880*/                   MOV R7, RZ ;
+.L_x_69:
+        /*4890*/                   LDL.LU R9, [R1+0x74]                                     (*"SpillRefill"*);
+        /*48a0*/              @!P0 SHF.L.U32 R7, R116, 0x10, RZ ;
+.L_x_70:
+        /*48b0*/                   LDL.LU R110, [R1+0x64]                                   (*"SpillRefill"*);
+        /*48c0*/              @!P0 SHF.L.U32 R109, R114, 0x10, RZ ;
+.L_x_71:
+        /*48d0*/                   LDL.LU R111, [R1+0x8]                                    (*"SpillRefill"*);
+        /*48e0*/                   MOV R4, RZ ;
+.L_x_72:
+        /*48f0*/                   LDL.LU R116, [R1+0x70]                                   (*"SpillRefill"*);
+        /*4900*/              @!P0 SHF.L.U32 R4, R117, 0x10, RZ ;
+.L_x_73:
+        /*4910*/                   LDL.LU R114, [R1+0x6c]                                   (*"SpillRefill"*);
+.L_x_74:
+        /*4920*/                   LDL.LU R117, [R1+0x68]                                   (*"SpillRefill"*);
+        /*4930*/                   IADD3.X R59, PT, PT, RZ, R61, RZ, P1, !PT ;
+        /*4940*/                   LD.E.U16 R58, desc[UR4][R58.64] ;
+.L_x_75:
+        /*4950*/                   LDL.LU R59, [R1+0x60]                                    (*"SpillRefill"*);
+        /*4960*/                   IADD3.X R65, PT, PT, RZ, R61.reuse, RZ, P2, !PT ;
+        /*4970*/                   IADD3.X R61, PT, PT, RZ, R61, RZ, P3, !PT ;
+        /*4980*/                   LD.E.U16 R64, desc[UR4][R64.64] ;
+        /*4990*/                   LD.E.U16 R60, desc[UR4][R60.64] ;
+        /*49a0*/                   FFMA R89, R68.reuse, R70, R89 ;
+        /*49b0*/                   FFMA R88, R71, R44, R88 ;
+        /*49c0*/                   FFMA R90, R69, R70.reuse, R90 ;
+        /*49d0*/                   FFMA R108, R68, R21.reuse, R108 ;
+        /*49e0*/                   FFMA R91, R71.reuse, R70, R91 ;
+        /*49f0*/                   FFMA R104, R71, R21, R104 ;
+        /*4a00*/                   FFMA R108, R69, R38, R108 ;
+        /*4a10*/                   SHF.L.U32 R96, R96, 0x10, RZ ;
+        /*4a20*/                   SHF.L.U32 R97, R97, 0x10, RZ ;
+        /*4a30*/                   SHF.L.U32 R98, R98, 0x10, RZ ;
+        /*4a40*/                   FFMA R39, R71, R39, R108 ;
+        /*4a50*/                   FFMA R65, R2.reuse, R110, RZ ;
+        /*4a60*/                   FFMA R110, R2.reuse, R116.reuse, RZ ;
+        /*4a70*/                   FFMA R61, R2, R111.reuse, RZ ;
+        /*4a80*/                   FFMA R65, R40.reuse, R111, R65 ;
+        /*4a90*/                   FFMA R110, R40.reuse, R117, R110 ;
+        /*4aa0*/                   FFMA R61, R40, R116, R61 ;
+        /*4ab0*/                   FFMA R110, R41.reuse, R114, R110 ;
+        /*4ac0*/                   FFMA R65, R41.reuse, R116, R65 ;
+        /*4ad0*/                   FFMA R111, R41, R117, R61 ;
+        /*4ae0*/                   FFMA R116, R42, R122, R110 ;
+        /*4af0*/                   FFMA R110, R68, R44, R86 ;
+        /*4b00*/                   FFMA R110, R69, R36, R110 ;
+        /*4b10*/                   FFMA R86, R43, R59, R116 ;
+        /*4b20*/                   FFMA R116, R42, R114, R111 ;
+        /*4b30*/                   FFMA R59, R2, R24, RZ ;
+        /*4b40*/                   FFMA R37, R71, R37, R110 ;
+        /*4b50*/                   FFMA R110, R43, R122, R116 ;
+        /*4b60*/                   FFMA R116, R40, R17, R59 ;
+        /*4b70*/                   FFMA R65, R42, R117, R65 ;
+        /*4b80*/                   FFMA R61, R41, R98, R116 ;
+        /*4b90*/                   FFMA R114, R43, R114, R65 ;
+        /*4ba0*/                   FFMA R116, R42, R97, R61 ;
+        /*4bb0*/                   FFMA R59, R45.reuse, R125.reuse, R114 ;
+        /*4bc0*/                   FFMA R125, R2, R125, RZ ;
+        /*4bd0*/                   FFMA R61, R45, R12, R110 ;
+        /*4be0*/                   FFMA R116, R43, R96, R116 ;
+        /*4bf0*/                   FFMA R110, R46, R12.reuse, R59 ;
+        /*4c00*/                   FFMA R59, R2, R9, RZ ;
+        /*4c10*/                   FFMA R114, R40, R12.reuse, R125 ;
+        /*4c20*/                   FFMA R117, R45, R25, R116 ;
+        /*4c30*/                   FFMA R122, R2, R12, RZ ;
+        /*4c40*/                   FFMA R12, R40, R10, R59 ;
+        /*4c50*/                   FFMA R65, R41, R9.reuse, R114 ;
+        /*4c60*/                   FFMA R111, R45, R9.reuse, R86 ;
+        /*4c70*/                   FFMA R86, R46, R18, R117 ;
+        /*4c80*/                   FFMA R59, R40, R9.reuse, R122 ;
+        /*4c90*/                   FFMA R61, R46, R9, R61 ;
+        /*4ca0*/                   FFMA R117, R41, R11, R12 ;
+        /*4cb0*/                   FFMA R9, R47.reuse, R9, R110 ;
+        /*4cc0*/                   FFMA R12, R42, R10.reuse, R65 ;
+        /*4cd0*/                   FFMA R65, R47, R83, R86 ;
+        /*4ce0*/                   FFMA R114, R46, R10.reuse, R111 ;
+        /*4cf0*/                   FFMA R59, R41, R10.reuse, R59 ;
+        /*4d00*/                   FFMA R110, R47.reuse, R10.reuse, R61 ;
+        /*4d10*/                   FFMA R86, R48.reuse, R10, R9 ;
+        /*4d20*/                   FFMA R10, R48, R84, R65 ;
+        /*4d30*/                   FFMA R9, R47, R11, R114 ;
+        /*4d40*/                   FFMA R114, R42.reuse, R13, R117 ;
+        /*4d50*/                   FFMA R116, R42, R11, R59 ;
+        /*4d60*/                   FFMA R59, R49, R85, R10 ;
+        /*4d70*/                   FFMA R10, R48.reuse, R13, R9 ;
+        /*4d80*/                   FFMA R9, R43, R124.reuse, R114 ;
+        /*4d90*/                   FFMA R114, R48, R11, R110 ;
+        /*4da0*/                   FFMA R110, R50, R27, R59 ;
+        /*4db0*/                   FFMA R124, R49, R124, R10 ;
+        /*4dc0*/                   FFMA R10, R43, R13, R116 ;
+        /*4dd0*/                   SHF.L.U32 R105, R105, 0x10, RZ ;
+        /*4de0*/                   FFMA R59, R51, R19, R110 ;
+        /*4df0*/                   FFMA R13, R49, R13, R114 ;
+.L_x_76:
+        /*4e00*/                   LDL.LU R125, [R1+0x4]                                    (*"SpillRefill"*);
+        /*4e10*/                   FFMA R114, R52, R78, R59 ;
+        /*4e20*/                   FFMA R110, R69, R44, R87 ;
+        /*4e30*/                   FFMA R12, R43, R11.reuse, R12 ;
+        /*4e40*/                   FFMA R11, R49, R11, R86 ;
+        /*4e50*/                   FFMA R61, R53, R79, R114 ;
+        /*4e60*/                   FFMA R86, R69, R34, R89 ;
+        /*4e70*/                   FFMA R36, R71.reuse, R36, R110 ;
+        /*4e80*/                   FFMA R59, R2, R17, RZ ;
+        /*4e90*/                   FFMA R110, R54, R80, R61 ;
+        /*4ea0*/                   FFMA R35, R71, R35, R86 ;
+        /*4eb0*/                   FFMA R44, R2, R98.reuse, RZ ;
+        /*4ec0*/                   FFMA R86, R40, R98, R59 ;
+        /*4ed0*/                   FFMA R65, R55, R28, R110 ;
+        /*4ee0*/                   FFMA R59, R40, R97.reuse, R44 ;
+        /*4ef0*/                   FFMA R61, R41, R97, R86 ;
+        /*4f00*/                   FFMA R44, R56, R20, R65 ;
+        /*4f10*/                   FFMA R86, R42, R96, R61 ;
+        /*4f20*/                   FFMA R61, R57, R14, R44 ;
+        /*4f30*/                   FFMA R59, R41, R96, R59 ;
+        /*4f40*/                   FFMA R34, R71, R34, R90 ;
+        /*4f50*/                   FFMA R44, R69, R21, R107 ;
+        /*4f60*/                   FFMA R90, R62, R74, R61 ;
+        /*4f70*/                   FFMA R70, R42, R99.reuse, R59 ;
+        /*4f80*/                   FFMA R86, R43, R99, R86 ;
+        /*4f90*/                   FFMA R38, R71, R38, R44 ;
+        /*4fa0*/                   FFMA R59, R63, R75, R90 ;
+        /*4fb0*/                   FFMA R44, R43, R100, R70 ;
+        /*4fc0*/                   FFMA R21, R45, R18, R86 ;
+        /*4fd0*/                   FFMA R70, R66, R29, R59 ;
+        /*4fe0*/                   FFMA R29, R45, R83.reuse, R44 ;
+        /*4ff0*/                   FFMA R90, R46, R83, R21 ;
+        /*5000*/                   FFMA R86, R46, R84.reuse, R29 ;
+        /*5010*/                   FFMA R59, R47.reuse, R84, R90 ;
+        /*5020*/                   FFMA R61, R2, R23, RZ ;
+        /*5030*/                   SHF.L.U32 R21, R94, 0x10, RZ ;
+        /*5040*/                   FFMA R29, R47, R85.reuse, R86 ;
+        /*5050*/                   FFMA R90, R48, R85, R59 ;
+        /*5060*/                   FFMA R94, R2, R3.reuse, RZ ;
+        /*5070*/                   FFMA R108, R40, R3, R61 ;
+        /*5080*/                   FFMA R86, R48, R82.reuse, R29 ;
+        /*5090*/                   FFMA R59, R49, R82, R90 ;
+        /*50a0*/                   FFMA R94, R40, R105.reuse, R94 ;
+        /*50b0*/                   FFMA R65, R41, R105, R108 ;
+        /*50c0*/                   FFMA R29, R49, R81, R86 ;
+        /*50d0*/                   SHF.L.U32 R44, R93, 0x10, RZ ;
+        /*50e0*/                   FFMA R90, R50, R19, R59 ;
+        /*50f0*/                   FFMA R61, R41, R21.reuse, R94 ;
+        /*5100*/                   FFMA R108, R42, R21, R65 ;
+        /*5110*/                   FFMA R86, R50, R78.reuse, R29 ;
+        /*5120*/                   FFMA R59, R51, R78, R90 ;
+        /*5130*/                   FFMA R94, R42, R44.reuse, R61 ;
+        /*5140*/                   FFMA R108, R43, R44, R108 ;
+        /*5150*/                   FFMA R29, R51, R79.reuse, R86 ;
+        /*5160*/                   FFMA R90, R52.reuse, R79, R59 ;
+        /*5170*/                   FFMA R94, R43, R95, R94 ;
+        /*5180*/                   FFMA R65, R45, R24, R108 ;
+        /*5190*/                   FFMA R86, R52, R80.reuse, R29 ;
+        /*51a0*/                   FFMA R59, R53, R80, R90 ;
+        /*51b0*/                   FFMA R61, R45, R17.reuse, R94 ;
+        /*51c0*/                   FFMA R94, R46, R17, R65 ;
+        /*51d0*/                   FFMA R29, R53, R77.reuse, R86 ;
+        /*51e0*/                   FFMA R86, R54, R77, R59 ;
+        /*51f0*/                   FFMA R90, R46, R98.reuse, R61 ;
+        /*5200*/                   FFMA R65, R47, R98, R94 ;
+        /*5210*/                   FFMA R29, R54, R76, R29 ;
+        /*5220*/                   FFMA R59, R55, R20, R86 ;
+        /*5230*/                   FFMA R61, R47, R97.reuse, R90 ;
+        /*5240*/                   FFMA R86, R48, R97, R65 ;
+        /*5250*/                   FFMA R29, R55, R14.reuse, R29 ;
+        /*5260*/                   FFMA R90, R56, R14, R59 ;
+        /*5270*/                   FFMA R94, R48, R96.reuse, R61 ;
+        /*5280*/                   FFMA R65, R49, R96, R86 ;
+        /*5290*/                   FFMA R86, R56, R74.reuse, R29 ;
+        /*52a0*/                   FFMA R59, R57, R74, R90 ;
+        /*52b0*/                   FFMA R61, R49, R99, R94 ;
+        /*52c0*/                   FFMA R108, R50, R25, R65 ;
+        /*52d0*/                   FFMA R29, R57, R75.reuse, R86 ;
+        /*52e0*/                   FFMA R90, R62, R75, R59 ;
+        /*52f0*/                   FFMA R94, R50, R18.reuse, R61 ;
+        /*5300*/                   FFMA R65, R51, R18, R108 ;
+        /*5310*/                   FFMA R86, R62, R30.reuse, R29 ;
+        /*5320*/                   FFMA R59, R63, R30, R90 ;
+        /*5330*/                   FFMA R61, R51, R83.reuse, R94 ;
+        /*5340*/                   FFMA R94, R52, R83, R65 ;
+        /*5350*/                   FFMA R29, R63, R31, R86 ;
+        /*5360*/                   FFMA R86, R66, R15.reuse, R59 ;
+        /*5370*/                   FFMA R15, R67, R15, R70 ;
+        /*5380*/                   FFMA R90, R52, R84, R61 ;
+        /*5390*/                   FFMA R70, R66, R6, R29 ;
+        /*53a0*/                   FFMA R61, R53, R84, R94 ;
+        /*53b0*/                   FFMA R29, R67, R6.reuse, R86 ;
+        /*53c0*/                   FFMA R6, R68, R6, R15 ;
+        /*53d0*/                   FFMA R59, R53, R85.reuse, R90 ;
+        /*53e0*/                   FFMA R15, R67, R72.reuse, R70 ;
+        /*53f0*/                   FFMA R86, R54, R85, R61 ;
+        /*5400*/                   FFMA R70, R68, R72.reuse, R29 ;
+        /*5410*/                   FFMA R29, R2, R105, RZ ;
+        /*5420*/                   FFMA R72, R69, R72, R6 ;
+        /*5430*/                   FFMA R90, R54, R82, R59 ;
+        /*5440*/                   FFMA R59, R55.reuse, R27, R86 ;
+        /*5450*/                   FFMA R6, R68, R73, R15 ;
+        /*5460*/                   FFMA R86, R40, R21, R29 ;
+        /*5470*/                   FFMA R29, R55, R19.reuse, R90 ;
+        /*5480*/                   FFMA R90, R56.reuse, R19, R59 ;
+        /*5490*/                   FFMA R6, R69, R32, R6 ;
+        /*54a0*/                   FFMA R15, R41, R44, R86 ;
+        /*54b0*/                   FFMA R86, R56, R78.reuse, R29 ;
+        /*54c0*/                   FFMA R29, R57, R78, R90 ;
+        /*54d0*/                   FFMA R33, R71, R33, R6 ;
+        /*54e0*/                   FFMA R6, R42, R95, R15 ;
+        /*54f0*/                   FFMA R15, R57, R79.reuse, R86 ;
+        /*5500*/                   FFMA R90, R62, R79, R29 ;
+        /*5510*/                   FFMA R6, R43, R102, R6 ;
+        /*5520*/                   FFMA R70, R69, R73, R70 ;
+        /*5530*/                   FFMA R86, R62, R80.reuse, R15 ;
+        /*5540*/                   FFMA R59, R63, R80, R90 ;
+        /*5550*/                   FFMA R15, R45, R98, R6 ;
+        /*5560*/                   FFMA R32, R71, R32, R70 ;
+        /*5570*/                   FFMA R29, R63, R77, R86 ;
+        /*5580*/                   FFMA R70, R66, R28, R59 ;
+        /*5590*/                   FFMA R28, R46, R97, R15 ;
+        /*55a0*/                   FFMA R6, R66, R20, R29 ;
+        /*55b0*/                   FFMA R59, R2.reuse, R26, RZ ;
+        /*55c0*/                   FFMA R29, R47, R96, R28 ;
+        /*55d0*/                   FFMA R15, R67, R20, R70 ;
+        /*55e0*/                   SHF.L.U32 R103, R103, 0x10, RZ ;
+        /*55f0*/                   FFMA R28, R2, R5, RZ ;
+        /*5600*/                   FFMA R20, R48, R99, R29 ;
+        /*5610*/                   FFMA R70, R40.reuse, R5, R59 ;
+        /*5620*/                   SHF.L.U32 R101, R101, 0x10, RZ ;
+        /*5630*/                   FFMA R28, R40, R103.reuse, R28 ;
+        /*5640*/                   FFMA R29, R49, R100, R20 ;
+        /*5650*/                   FFMA R59, R41.reuse, R103, R70 ;
+        /*5660*/                   SHF.L.U32 R92, R92, 0x10, RZ ;
+        /*5670*/                   FFMA R61, R41, R101, R28 ;
+        /*5680*/                   FFMA R20, R50, R83, R29 ;
+        /*5690*/                   FFMA R28, R42, R101, R59 ;
+        /*56a0*/                   FFMA R59, R2, R103, RZ ;
+        /*56b0*/                   FFMA R73, R71, R73, R72 ;
+        /*56c0*/                   FFMA R61, R42, R92, R61 ;
+        /*56d0*/                   FFMA R29, R51, R84, R20 ;
+        /*56e0*/                   FFMA R72, R43.reuse, R92, R28 ;
+        /*56f0*/                   FFMA R28, R40, R101, R59 ;
+        /*5700*/                   FFMA R70, R43, R106, R61 ;
+        /*5710*/                   FFMA R20, R52, R85, R29 ;
+        /*5720*/                   FFMA R61, R45, R23, R72 ;
+        /*5730*/                   FFMA R59, R41, R92, R28 ;
+        /*5740*/                   FFMA R29, R53, R82, R20 ;
+        /*5750*/                   FFMA R72, R46, R3.reuse, R61 ;
+        /*5760*/                   FFMA R28, R42, R106, R59 ;
+        /*5770*/                   FFMA R70, R45, R3, R70 ;
+        /*5780*/                   FFMA R20, R54, R81, R29 ;
+        /*5790*/                   FFMA R59, R47, R105, R72 ;
+        /*57a0*/                   FFMA R28, R43, R7, R28 ;
+        /*57b0*/                   FFMA R70, R46, R105, R70 ;
+        /*57c0*/                   FFMA R29, R55, R78, R20 ;
+        /*57d0*/                   FFMA R72, R48, R21, R59 ;
+        /*57e0*/                   FFMA R59, R45, R105, R28 ;
+        /*57f0*/                   FFMA R61, R47, R21, R70 ;
+        /*5800*/                   FFMA R20, R56, R79, R29 ;
+        /*5810*/                   FFMA R28, R46, R21, R59 ;
+        /*5820*/                   FFMA R70, R48, R44, R61 ;
+        /*5830*/                   FFMA R29, R57, R80, R20 ;
+        /*5840*/                   FFMA R61, R49, R44.reuse, R72 ;
+        /*5850*/                   FFMA R59, R47, R44, R28 ;
+        /*5860*/                   FFMA R70, R49, R95, R70 ;
+        /*5870*/                   FFMA R20, R62, R77, R29 ;
+        /*5880*/                   FFMA R72, R50, R24, R61 ;
+        /*5890*/                   FFMA R28, R48, R95, R59 ;
+        /*58a0*/                   FFMA R61, R50, R17.reuse, R70 ;
+        /*58b0*/                   FFMA R29, R63, R76, R20 ;
+        /*58c0*/                   FFMA R65, R51, R17, R72 ;
+        /*58d0*/                   FFMA R59, R49, R102, R28 ;
+        /*58e0*/                   FFMA R70, R51, R98, R61 ;
+        /*58f0*/                   FFMA R20, R66, R14, R29 ;
+        /*5900*/                   FFMA R72, R52, R98, R65 ;
+        /*5910*/                   FFMA R29, R67, R14, R6 ;
+        /*5920*/                   FFMA R28, R50, R98, R59 ;
+        /*5930*/                   FFMA R70, R52, R97.reuse, R70 ;
+        /*5940*/                   FFMA R6, R68.reuse, R14, R15 ;
+        /*5950*/                   FFMA R61, R53, R97.reuse, R72 ;
+        /*5960*/                   FFMA R15, R67, R74.reuse, R20 ;
+        /*5970*/                   FFMA R14, R68, R74, R29 ;
+        /*5980*/                   FFMA R29, R51, R97, R28 ;
+        /*5990*/                   FFMA R59, R53, R96, R70 ;
+        /*59a0*/                   FFMA R74, R69, R74, R6 ;
+        /*59b0*/                   FFMA R70, R54, R96.reuse, R61 ;
+        /*59c0*/                   FFMA R6, R68, R75, R15 ;
+        /*59d0*/                   FFMA R20, R52, R96, R29 ;
+        /*59e0*/                   FFMA R59, R54, R99, R59 ;
+        /*59f0*/                   FFMA R61, R55, R25, R70 ;
+        /*5a00*/                   FFMA R6, R69, R30, R6 ;
+        /*5a10*/                   FFMA R15, R53, R99, R20 ;
+        /*5a20*/                   FFMA R28, R55, R18.reuse, R59 ;
+        /*5a30*/                   FFMA R70, R56, R18, R61 ;
+        /*5a40*/                   FFMA R31, R71, R31, R6 ;
+        /*5a50*/                   FFMA R6, R54, R100, R15 ;
+        /*5a60*/                   FFMA R29, R56, R83.reuse, R28 ;
+        /*5a70*/                   FFMA R59, R57, R83, R70 ;
+        /*5a80*/                   FFMA R15, R55, R83, R6 ;
+        /*5a90*/                   FFMA R20, R57, R84.reuse, R29 ;
+        /*5aa0*/                   FFMA R28, R62, R84.reuse, R59 ;
+        /*5ab0*/                   FFMA R6, R56, R84, R15 ;
+        /*5ac0*/                   FFMA R14, R69, R75, R14 ;
+        /*5ad0*/                   FFMA R29, R62, R85.reuse, R20 ;
+        /*5ae0*/                   FFMA R59, R63, R85.reuse, R28 ;
+        /*5af0*/                   FFMA R15, R57, R85, R6 ;
+        /*5b00*/                   FFMA R30, R71, R30, R14 ;
+        /*5b10*/                   FFMA R14, R63, R82.reuse, R29 ;
+        /*5b20*/                   FFMA R20, R66, R27, R59 ;
+        /*5b30*/                   FFMA R6, R62, R82, R15 ;
+        /*5b40*/                   FFMA R27, R66, R19.reuse, R14 ;
+        /*5b50*/                   FFMA R29, R67, R19, R20 ;
+        /*5b60*/                   FFMA R19, R63, R81, R6 ;
+        /*5b70*/                   FFMA R28, R50, R22.reuse, R11 ;
+        /*5b80*/                   FFMA R59, R2, R22, RZ ;
+        /*5b90*/                   SHF.L.U32 R11, R60, 0x10, RZ ;
+        /*5ba0*/                   FFMA R14, R66, R78, R19 ;
+        /*5bb0*/                   FFMA R61, R45, R22, R12 ;
+        /*5bc0*/                   SHF.L.U32 R15, R64, 0x10, RZ ;
+        /*5bd0*/                   FFMA R20, R40, R16.reuse, R59 ;
+        /*5be0*/                   FFMA R19, R67, R79, R14 ;
+        /*5bf0*/                   FFMA R12, R45, R16.reuse, R10 ;
+        /*5c00*/                   FFMA R59, R2, R11, RZ ;
+        /*5c10*/                   FFMA R10, R46, R16.reuse, R61 ;
+        /*5c20*/                   FFMA R6, R50, R16.reuse, R13 ;
+        /*5c30*/                   FFMA R61, R2, R16.reuse, RZ ;
+        /*5c40*/                   FFMA R13, R51, R16, R28 ;
+        /*5c50*/                   FFMA R2, R68, R80, R19 ;
+        /*5c60*/                   SHF.L.U32 R58, R58, 0x10, RZ ;
+        /*5c70*/                   FFMA R16, R40.reuse, R15, R59 ;
+        /*5c80*/                   FFMA R27, R67, R78, R27 ;
+        /*5c90*/                   FFMA R2, R69, R77, R2 ;
+        /*5ca0*/                   FFMA R40, R40, R11.reuse, R61 ;
+        /*5cb0*/                   FFMA R19, R41.reuse, R58, R16 ;
+        /*5cc0*/                   FFMA R20, R41, R11, R20 ;
+        /*5cd0*/                   FFMA R14, R68, R79, R27 ;
+        /*5ce0*/                   FFMA R76, R71, R76, R2 ;
+        /*5cf0*/                   FFMA R41, R41, R15.reuse, R40 ;
+        /*5d00*/                   FFMA R2, R42.reuse, R4, R19 ;
+        /*5d10*/                   FFMA R20, R42.reuse, R15, R20 ;
+        /*5d20*/                   FFMA R14, R69, R80, R14 ;
+        /*5d30*/                   FFMA R41, R42, R58.reuse, R41 ;
+        /*5d40*/                   FFMA R2, R43.reuse, R109, R2 ;
+        /*5d50*/                   FFMA R27, R43, R58, R20 ;
+        /*5d60*/                   FFMA R77, R71, R77, R14 ;
+        /*5d70*/                   FFMA R14, R43, R4, R41 ;
+        /*5d80*/                   FFMA R19, R45.reuse, R103, R2 ;
+        /*5d90*/                   FFMA R27, R45.reuse, R26, R27 ;
+        /*5da0*/                   FFMA R20, R45.reuse, R11, R9 ;
+        /*5db0*/                   FFMA R14, R45, R5, R14 ;
+        /*5dc0*/                   FFMA R2, R46.reuse, R101, R19 ;
+        /*5dd0*/                   FFMA R16, R46.reuse, R5, R27 ;
+        /*5de0*/                   FFMA R27, R46.reuse, R15, R20 ;
+        /*5df0*/                   FFMA R14, R46.reuse, R103, R14 ;
+        /*5e00*/                   FFMA R12, R46, R11, R12 ;
+        /*5e10*/                   FFMA R9, R47.reuse, R92, R2 ;
+        /*5e20*/                   FFMA R78, R68, R78, R29 ;
+        /*5e30*/                   FFMA R29, R47.reuse, R58, R27 ;
+        /*5e40*/                   FFMA R16, R47.reuse, R103, R16 ;
+        /*5e50*/                   FFMA R19, R47.reuse, R101, R14 ;
+        /*5e60*/                   FFMA R41, R47.reuse, R15, R12 ;
+        /*5e70*/                   FFMA R10, R47, R11, R10 ;
+        /*5e80*/                   FFMA R2, R48.reuse, R106, R9 ;
+        /*5e90*/                   FFMA R14, R48.reuse, R4, R29 ;
+        /*5ea0*/                   FFMA R27, R48.reuse, R101, R16 ;
+        /*5eb0*/                   FFMA R19, R48.reuse, R92, R19 ;
+        /*5ec0*/                   FFMA R41, R48.reuse, R58, R41 ;
+        /*5ed0*/                   FFMA R29, R48, R15, R10 ;
+        /*5ee0*/                   FFMA R9, R49.reuse, R7, R2 ;
+        /*5ef0*/                   FFMA R14, R49.reuse, R109, R14 ;
+        /*5f00*/                   FFMA R12, R49.reuse, R92, R27 ;
+        /*5f10*/                   FFMA R10, R49.reuse, R106, R19 ;
+        /*5f20*/                   FFMA R16, R49.reuse, R4, R41 ;
+        /*5f30*/                   FFMA R29, R49, R58, R29 ;
+        /*5f40*/                   FFMA R2, R50.reuse, R105, R9 ;
+        /*5f50*/                   FFMA R124, R50.reuse, R11, R124 ;
+        /*5f60*/                   FFMA R14, R50.reuse, R103, R14 ;
+        /*5f70*/                   FFMA R12, R50.reuse, R23, R12 ;
+        /*5f80*/                   FFMA R10, R50.reuse, R3, R10 ;
+        /*5f90*/                   FFMA R16, R50.reuse, R5, R16 ;
+        /*5fa0*/                   FFMA R20, R50, R26, R29 ;
+        /*5fb0*/                   FFMA R9, R51.reuse, R21, R2 ;
+        /*5fc0*/                   FFMA R29, R51.reuse, R15, R124 ;
+        /*5fd0*/                   FFMA R19, R51.reuse, R101, R14 ;
+        /*5fe0*/                   FFMA R6, R51.reuse, R11, R6 ;
+        /*5ff0*/                   FFMA R12, R51.reuse, R3, R12 ;
+        /*6000*/                   FFMA R10, R51.reuse, R105, R10 ;
+        /*6010*/                   FFMA R16, R51.reuse, R103, R16 ;
+        /*6020*/                   FFMA R14, R52.reuse, R11, R13 ;
+        /*6030*/                   FFMA R20, R51, R5, R20 ;
+        /*6040*/                   FFMA R2, R52.reuse, R44, R9 ;
+        /*6050*/                   FFMA R29, R52.reuse, R58, R29 ;
+        /*6060*/                   FFMA R41, R52.reuse, R15, R6 ;
+        /*6070*/                   FFMA R12, R52.reuse, R105, R12 ;
+        /*6080*/                   FFMA R11, R52.reuse, R21, R10 ;
+        /*6090*/                   FFMA R19, R52.reuse, R92, R19 ;
+        /*60a0*/                   FFMA R27, R52.reuse, R101, R16 ;
+        /*60b0*/                   FFMA R15, R53.reuse, R15, R14 ;
+        /*60c0*/                   FFMA R20, R52, R103, R20 ;
+        /*60d0*/                   FFMA R9, R53.reuse, R95, R2 ;
+        /*60e0*/                   FFMA R29, R53.reuse, R4, R29 ;
+        /*60f0*/                   FFMA R41, R53.reuse, R58, R41 ;
+        /*6100*/                   FFMA R13, R53.reuse, R21, R12 ;
+        /*6110*/                   FFMA R2, R53.reuse, R44, R11 ;
+        /*6120*/                   FFMA R6, R53.reuse, R106, R19 ;
+        /*6130*/                   FFMA R27, R53.reuse, R92, R27 ;
+        /*6140*/                   FFMA R58, R54.reuse, R58, R15 ;
+        /*6150*/                   FFMA R53, R53, R101, R20 ;
+        /*6160*/                   FFMA R9, R54.reuse, R102, R9 ;
+        /*6170*/                   FFMA R14, R54.reuse, R109, R29 ;
+        /*6180*/                   FFMA R16, R54.reuse, R4, R41 ;
+        /*6190*/                   FFMA R13, R54.reuse, R44, R13 ;
+        /*61a0*/                   FFMA R4, R54.reuse, R95, R2 ;
+        /*61b0*/                   FFMA R10, R54.reuse, R7, R6 ;
+        /*61c0*/                   FFMA R12, R54.reuse, R106, R27 ;
+        /*61d0*/                   FFMA R11, R55.reuse, R26, R58 ;
+        /*61e0*/                   FFMA R54, R54, R92, R53 ;
+        /*61f0*/                   FFMA R2, R55.reuse, R98, R9 ;
+        /*6200*/                   FFMA R14, R55.reuse, R103, R14 ;
+        /*6210*/                   FFMA R6, R55.reuse, R24, R13 ;
+        /*6220*/                   FFMA R9, R55.reuse, R17, R4 ;
+        /*6230*/                   FFMA R10, R55.reuse, R105, R10 ;
+        /*6240*/                   FFMA R16, R55.reuse, R5.reuse, R16 ;
+        /*6250*/                   FFMA R20, R56.reuse, R5, R11 ;
+        /*6260*/                   FFMA R12, R55.reuse, R3, R12 ;
+        /*6270*/                   FFMA R54, R55, R23, R54 ;
+        /*6280*/                   FFMA R5, R56.reuse, R97, R2 ;
+        /*6290*/                   FFMA R15, R56.reuse, R101, R14 ;
+        /*62a0*/                   FFMA R11, R56.reuse, R17, R6 ;
+        /*62b0*/                   FFMA R4, R56.reuse, R98, R9 ;
+        /*62c0*/                   FFMA R13, R56.reuse, R21, R10 ;
+        /*62d0*/                   FFMA R12, R56.reuse, R105, R12 ;
+        /*62e0*/                   FFMA R54, R56.reuse, R3, R54 ;
+        /*62f0*/                   FFMA R2, R57.reuse, R96, R5 ;
+        /*6300*/                   FFMA R16, R56, R103, R16 ;
+        /*6310*/                   FFMA R15, R57.reuse, R92, R15 ;
+        /*6320*/                   FFMA R6, R57.reuse, R98, R11 ;
+        /*6330*/                   FFMA R9, R57.reuse, R97, R4 ;
+        /*6340*/                   FFMA R10, R57.reuse, R44, R13 ;
+        /*6350*/                   FFMA R103, R57.reuse, R103, R20 ;
+        /*6360*/                   FFMA R13, R57.reuse, R21, R12 ;
+        /*6370*/                   FFMA R54, R57.reuse, R105, R54 ;
+        /*6380*/                   FFMA R5, R62.reuse, R99, R2 ;
+        /*6390*/                   FFMA R57, R57, R101, R16 ;
+        /*63a0*/                   FFMA R2, R62.reuse, R106, R15 ;
+        /*63b0*/                   FFMA R11, R62.reuse, R97, R6 ;
+        /*63c0*/                   FFMA R4, R62.reuse, R96, R9 ;
+        /*63d0*/                   FFMA R9, R62.reuse, R95, R10 ;
+        /*63e0*/                   FFMA R6, R62.reuse, R44, R13 ;
+        /*63f0*/                   FFMA R103, R62.reuse, R101, R103 ;
+        /*6400*/                   FFMA R57, R62.reuse, R92, R57 ;
+        /*6410*/                   FFMA R13, R62, R21, R54 ;
+        /*6420*/                   FFMA R14, R63.reuse, R7, R2 ;
+        /*6430*/                   FFMA R2, R63.reuse, R100, R5 ;
+        /*6440*/                   FFMA R11, R63.reuse, R96, R11 ;
+        /*6450*/                   FFMA R7, R63.reuse, R99, R4 ;
+        /*6460*/                   FFMA R9, R63.reuse, R102, R9 ;
+        /*6470*/                   FFMA R12, R63.reuse, R95, R6 ;
+        /*6480*/                   FFMA R106, R63.reuse, R106, R57 ;
+        /*6490*/                   FFMA R92, R63.reuse, R92, R103 ;
+        /*64a0*/                   FFMA R13, R63, R44, R13 ;
+        /*64b0*/                   FFMA R5, R66.reuse, R83, R2 ;
+        /*64c0*/                   LDC.64 R50, c[0x0][0x390] ;
+        /*64d0*/                   FFMA R6, R66.reuse, R25, R11 ;
+        /*64e0*/                   FFMA R4, R66.reuse, R18, R7 ;
+        /*64f0*/                   FFMA R10, R66.reuse, R98, R9 ;
+        /*6500*/                   FFMA R11, R66.reuse, R17, R12 ;
+        /*6510*/                   FFMA R24, R66.reuse, R24, R13 ;
+        /*6520*/                   FFMA R92, R66.reuse, R23, R92 ;
+        /*6530*/                   FFMA R14, R66.reuse, R105, R14 ;
+        /*6540*/                   FFMA R106, R66, R3, R106 ;
+        /*6550*/                   FFMA R2, R67.reuse, R84, R5 ;
+        /*6560*/                   FFMA R7, R67.reuse, R18, R6 ;
+        /*6570*/                   FFMA R5, R67.reuse, R83, R4 ;
+        /*6580*/                   FFMA R9, R67.reuse, R97, R10 ;
+        /*6590*/                   FFMA R12, R67.reuse, R98, R11 ;
+        /*65a0*/                   FFMA R17, R67.reuse, R17, R24 ;
+        /*65b0*/                   FFMA R92, R67.reuse, R3, R92 ;
+        /*65c0*/                   FFMA R11, R67.reuse, R21, R14 ;
+        /*65d0*/                   FFMA R106, R67, R105, R106 ;
+        /*65e0*/                   FFMA R3, R68.reuse, R85, R2 ;
+        /*65f0*/                   FFMA R6, R68.reuse, R83, R7 ;
+        /*6600*/                   FFMA R4, R68.reuse, R84, R5 ;
+        /*6610*/                   FFMA R10, R68.reuse, R96, R9 ;
+        /*6620*/                   FFMA R7, R68.reuse, R97, R12 ;
+        /*6630*/                   FFMA R98, R68.reuse, R98, R17 ;
+        /*6640*/                   FFMA R92, R68.reuse, R105, R92 ;
+        /*6650*/                   FFMA R12, R68.reuse, R44, R11 ;
+        /*6660*/                   FFMA R9, R68, R21, R106 ;
+        /*6670*/                   FFMA R2, R69.reuse, R82, R3 ;
+        /*6680*/                   FFMA R3, R69.reuse, R85, R4 ;
+        /*6690*/                   FFMA R5, R69.reuse, R99, R10 ;
+        /*66a0*/                   FFMA R4, R69.reuse, R96, R7 ;
+        /*66b0*/                   FFMA R78, R69.reuse, R79, R78 ;
+        /*66c0*/                   FFMA R6, R69.reuse, R84, R6 ;
+        /*66d0*/                   FFMA R97, R69.reuse, R97, R98 ;
+        /*66e0*/                   FFMA R21, R69.reuse, R21, R92 ;
+        /*66f0*/                   FFMA R7, R69.reuse, R95, R12 ;
+        /*6700*/                   FFMA R10, R69, R44, R9 ;
+        /*6710*/                   FFMA R81, R71.reuse, R81, R2 ;
+        /*6720*/                   FFMA R82, R71.reuse, R82, R3 ;
+        /*6730*/                   FFMA R75, R71.reuse, R75, R74 ;
+        /*6740*/                   FFMA R80, R71.reuse, R80, R78 ;
+        /*6750*/                   FFMA R85, R71.reuse, R85, R6 ;
+        /*6760*/                   FFMA R100, R71.reuse, R100, R5 ;
+        /*6770*/                   FFMA R99, R71.reuse, R99, R4 ;
+        /*6780*/                   FFMA R96, R71.reuse, R96, R97 ;
+        /*6790*/                   FFMA R102, R71.reuse, R102, R7 ;
+        /*67a0*/                   FFMA R2, R71.reuse, R95, R10 ;
+        /*67b0*/                   FFMA R3, R71, R44, R21 ;
+        /*67c0*/                   IADD3 R55, PT, PT, R8, 0x1, RZ ;
+        /*67d0*/                   IADD3 R57, PT, PT, R8.reuse, 0x2, RZ ;
+        /*67e0*/                   IADD3 R59, PT, PT, R8.reuse, 0x2a, RZ ;
+        /*67f0*/                   IADD3 R61, PT, PT, R8.reuse, 0x2b, RZ ;
+        /*6800*/                   IADD3 R63, PT, PT, R8.reuse, 0x2c, RZ ;
+        /*6810*/                   IADD3 R65, PT, PT, R8.reuse, 0x54, RZ ;
+        /*6820*/                   IADD3 R67, PT, PT, R8, 0x55, RZ ;
+        /*6830*/                   IADD3 R69, PT, PT, R8.reuse, 0x56, RZ ;
+        /*6840*/                   IADD3 R71, PT, PT, R8.reuse, 0x7e, RZ ;
+        /*6850*/                   IADD3 R79, PT, PT, R8.reuse, 0x7f, RZ ;
+        /*6860*/                   IADD3 R87, PT, PT, R8.reuse, 0x80, RZ ;
+        /*6870*/                   IADD3 R93, PT, PT, R8.reuse, 0xa8, RZ ;
+        /*6880*/                   IADD3 R95, PT, PT, R8, 0xa9, RZ ;
+        /*6890*/                   IADD3 R107, PT, PT, R8.reuse, 0xaa, RZ ;
+        /*68a0*/                   IADD3 R109, PT, PT, R8.reuse, 0xd2, RZ ;
+        /*68b0*/                   IADD3 R111, PT, PT, R8.reuse, 0xd3, RZ ;
+        /*68c0*/                   IADD3 R5, PT, PT, R8.reuse, 0xd4, RZ ;
+        /*68d0*/                   IADD3 R7, PT, PT, R8.reuse, 0xfc, RZ ;
+        /*68e0*/                   IADD3 R9, PT, PT, R8, 0xfd, RZ ;
+        /*68f0*/                   IADD3 R11, PT, PT, R8.reuse, 0xfe, RZ ;
+        /*6900*/                   IADD3 R13, PT, PT, R8.reuse, 0x126, RZ ;
+        /*6910*/                   IADD3 R15, PT, PT, R8.reuse, 0x127, RZ ;
+        /*6920*/                   IADD3 R17, PT, PT, R8.reuse, 0x128, RZ ;
+        /*6930*/                   IADD3 R19, PT, PT, R8.reuse, 0x150, RZ ;
+        /*6940*/                   IADD3 R21, PT, PT, R8, 0x151, RZ ;
+        /*6950*/                   IADD3 R23, PT, PT, R8.reuse, 0x152, RZ ;
+        /*6960*/                   IADD3 R25, PT, PT, R8.reuse, 0x17a, RZ ;
+        /*6970*/                   IADD3 R27, PT, PT, R8.reuse, 0x17b, RZ ;
+        /*6980*/                   IADD3 R29, PT, PT, R8.reuse, 0x17c, RZ ;
+        /*6990*/                   IADD3 R41, PT, PT, R8.reuse, 0x1a4, RZ ;
+        /*69a0*/                   IADD3 R43, PT, PT, R8, 0x1a5, RZ ;
+        /*69b0*/                   IADD3 R45, PT, PT, R8.reuse, 0x1a6, RZ ;
+        /*69c0*/                   IADD3 R47, PT, PT, R8.reuse, 0x1ce, RZ ;
+        /*69d0*/                   IADD3 R49, PT, PT, R8.reuse, 0x1cf, RZ ;
+        /*69e0*/                   IADD3 R83, PT, PT, R8.reuse, 0x1d0, RZ ;
+        /*69f0*/                   IMAD.WIDE R52, R8, 0x3800, R50 ;
+        /*6a00*/                   IMAD.WIDE R54, R55, 0x3800, R50 ;
+        /*6a10*/                   IMAD.WIDE R56, R57, 0x3800, R50 ;
+        /*6a20*/                   IMAD.WIDE R58, R59, 0x3800, R50 ;
+        /*6a30*/                   IMAD.WIDE R60, R61, 0x3800, R50 ;
+        /*6a40*/                   IMAD.WIDE R62, R63, 0x3800, R50 ;
+        /*6a50*/                   IMAD.WIDE R64, R65, 0x3800, R50 ;
+        /*6a60*/                   IMAD.WIDE R66, R67, 0x3800, R50 ;
+        /*6a70*/                   IMAD.WIDE R68, R69, 0x3800, R50 ;
+        /*6a80*/                   IMAD.WIDE R70, R71, 0x3800, R50 ;
+        /*6a90*/                   IMAD.WIDE R78, R79, 0x3800, R50 ;
+        /*6aa0*/                   IMAD.WIDE R86, R87, 0x3800, R50 ;
+        /*6ab0*/                   IMAD.WIDE R92, R93, 0x3800, R50 ;
+        /*6ac0*/                   IMAD.WIDE R94, R95, 0x3800, R50 ;
+        /*6ad0*/                   IMAD.WIDE R106, R107, 0x3800, R50 ;
+        /*6ae0*/                   IMAD.WIDE R108, R109, 0x3800, R50 ;
+        /*6af0*/                   IMAD.WIDE R110, R111, 0x3800, R50 ;
+        /*6b00*/                   IMAD.WIDE R4, R5, 0x3800, R50 ;
+        /*6b10*/                   IMAD.WIDE R6, R7, 0x3800, R50 ;
+        /*6b20*/                   IMAD.WIDE R8, R9, 0x3800, R50 ;
+        /*6b30*/                   IMAD.WIDE R10, R11, 0x3800, R50 ;
+        /*6b40*/                   IMAD.WIDE R12, R13, 0x3800, R50 ;
+        /*6b50*/                   IMAD.WIDE R14, R15, 0x3800, R50 ;
+        /*6b60*/                   IMAD.WIDE R16, R17, 0x3800, R50 ;
+        /*6b70*/                   IMAD.WIDE R18, R19, 0x3800, R50 ;
+        /*6b80*/                   IMAD.WIDE R20, R21, 0x3800, R50 ;
+        /*6b90*/                   IMAD.WIDE R22, R23, 0x3800, R50 ;
+        /*6ba0*/                   IMAD.WIDE R24, R25, 0x3800, R50 ;
+        /*6bb0*/                   IMAD.WIDE R26, R27, 0x3800, R50 ;
+        /*6bc0*/                   IMAD.WIDE R28, R29, 0x3800, R50 ;
+        /*6bd0*/                   IMAD.WIDE R40, R41, 0x3800, R50 ;
+        /*6be0*/                   IMAD.WIDE R42, R43, 0x3800, R50 ;
+        /*6bf0*/                   IMAD.WIDE R44, R45, 0x3800, R50 ;
+        /*6c00*/                   IMAD.WIDE R46, R47, 0x3800, R50 ;
+        /*6c10*/                   IMAD.WIDE R48, R49, 0x3800, R50 ;
+        /*6c20*/                   F2FP.BF16.F32.PACK_AB R2, R2, R3 ;
+        /*6c30*/                   IMAD.WIDE R50, R83, 0x3800, R50 ;
+        /*6c40*/                   F2FP.BF16.F32.PACK_AB R96, R96, R102 ;
+        /*6c50*/                   IMAD.WIDE.U32 R52, R0, 0x2, R52 ;
+        /*6c60*/                   F2FP.BF16.F32.PACK_AB R99, R100, R99 ;
+        /*6c70*/                   IMAD.WIDE.U32 R54, R0, 0x2, R54 ;
+        /*6c80*/                   PRMT R3, R96, 0x7632, R3 ;
+        /*6c90*/                   IMAD.WIDE.U32 R56, R0, 0x2, R56 ;
+        /*6ca0*/                   F2FP.BF16.F32.PACK_AB R82, R82, R85 ;
+        /*6cb0*/                   IMAD.WIDE.U32 R58, R0, 0x2, R58 ;
+        /*6cc0*/                   IMAD.WIDE.U32 R60, R0, 0x2, R60 ;
+        /*6cd0*/                   IMAD.WIDE.U32 R62, R0, 0x2, R62 ;
+        /*6ce0*/                   IMAD.WIDE.U32 R64, R0, 0x2, R64 ;
+        /*6cf0*/                   IMAD.WIDE.U32 R66, R0, 0x2, R66 ;
+        /*6d00*/                   IMAD.WIDE.U32 R68, R0, 0x2, R68 ;
+        /*6d10*/                   IMAD.WIDE.U32 R70, R0, 0x2, R70 ;
+        /*6d20*/                   IMAD.WIDE.U32 R78, R0, 0x2, R78 ;
+        /*6d30*/                   IMAD.WIDE.U32 R86, R0, 0x2, R86 ;
+        /*6d40*/                   IMAD.WIDE.U32 R92, R0, 0x2, R92 ;
+        /*6d50*/                   IMAD.WIDE.U32 R94, R0, 0x2, R94 ;
+        /*6d60*/                   IMAD.WIDE.U32 R106, R0, 0x2, R106 ;
+        /*6d70*/                   IMAD.WIDE.U32 R108, R0, 0x2, R108 ;
+        /*6d80*/                   IMAD.WIDE.U32 R110, R0, 0x2, R110 ;
+        /*6d90*/                   IMAD.WIDE.U32 R4, R0, 0x2, R4 ;
+        /*6da0*/                   IMAD.WIDE.U32 R6, R0, 0x2, R6 ;
+        /*6db0*/                   IMAD.WIDE.U32 R8, R0, 0x2, R8 ;
+        /*6dc0*/                   IMAD.WIDE.U32 R10, R0, 0x2, R10 ;
+        /*6dd0*/                   IMAD.WIDE.U32 R12, R0, 0x2, R12 ;
+        /*6de0*/                   IMAD.WIDE.U32 R14, R0, 0x2, R14 ;
+        /*6df0*/                   IMAD.WIDE.U32 R16, R0, 0x2, R16 ;
+        /*6e00*/                   IMAD.WIDE.U32 R18, R0, 0x2, R18 ;
+        /*6e10*/                   IMAD.WIDE.U32 R20, R0, 0x2, R20 ;
+        /*6e20*/                   IMAD.WIDE.U32 R22, R0, 0x2, R22 ;
+        /*6e30*/                   IMAD.WIDE.U32 R24, R0, 0x2, R24 ;
+        /*6e40*/                   IMAD.WIDE.U32 R26, R0, 0x2, R26 ;
+        /*6e50*/                   IMAD.WIDE.U32 R28, R0, 0x2, R28 ;
+        /*6e60*/                   IMAD.WIDE.U32 R40, R0, 0x2, R40 ;
+        /*6e70*/                   IMAD.WIDE.U32 R42, R0, 0x2, R42 ;
+        /*6e80*/                   IMAD.WIDE.U32 R44, R0, 0x2, R44 ;
+        /*6e90*/                   IMAD.WIDE.U32 R46, R0, 0x2, R46 ;
+        /*6ea0*/                   IMAD.WIDE.U32 R48, R0, 0x2, R48 ;
+        /*6eb0*/                   IMAD.WIDE.U32 R50, R0, 0x2, R50 ;
+        /*6ec0*/                   PRMT R0, R2, 0x7632, R0 ;
+        /*6ed0*/                   STG.E.U16 desc[UR4][R52.64], R2 ;
+        /*6ee0*/                   F2FP.BF16.F32.PACK_AB R80, R80, R81 ;
+        /*6ef0*/                   F2FP.BF16.F32.PACK_AB R76, R76, R77 ;
+        /*6f00*/                   STG.E.U16 desc[UR4][R54.64], R0 ;
+        /*6f10*/                   F2FP.BF16.F32.PACK_AB R30, R30, R75 ;
+        /*6f20*/                   STG.E.U16 desc[UR4][R56.64], R96 ;
+        /*6f30*/                   PRMT R53, R99, 0x7632, R53 ;
+        /*6f40*/                   STG.E.U16 desc[UR4][R58.64], R3 ;
+        /*6f50*/                   PRMT R2, R82, 0x7632, R2 ;
+        /*6f60*/                   PRMT R0, R80, 0x7632, R0 ;
+        /*6f70*/                   STG.E.U16 desc[UR4][R60.64], R99 ;
+        /*6f80*/                   F2FP.BF16.F32.PACK_AB R31, R73, R31 ;
+        /*6f90*/                   STG.E.U16 desc[UR4][R62.64], R53 ;
+        /*6fa0*/                   PRMT R52, R30, 0x7632, R52 ;
+        /*6fb0*/                   STG.E.U16 desc[UR4][R64.64], R82 ;
+        /*6fc0*/                   PRMT R3, R76, 0x7632, R3 ;
+        /*6fd0*/                   F2FP.BF16.F32.PACK_AB R32, R33, R32 ;
+        /*6fe0*/                   STG.E.U16 desc[UR4][R66.64], R2 ;
+        /*6ff0*/                   PRMT R54, R31, 0x7632, R54 ;
+        /*7000*/                   STG.E.U16 desc[UR4][R68.64], R80 ;
+        /*7010*/                   F2FP.BF16.F32.PACK_AB R34, R34, R91 ;
+        /*7020*/                   STG.E.U16 desc[UR4][R70.64], R0 ;
+        /*7030*/                   F2FP.BF16.F32.PACK_AB R35, R88, R35 ;
+        /*7040*/                   STG.E.U16 desc[UR4][R78.64], R76 ;
+        /*7050*/                   PRMT R2, R32, 0x7632, R2 ;
+        /*7060*/                   STG.E.U16 desc[UR4][R86.64], R3 ;
+        /*7070*/                   F2FP.BF16.F32.PACK_AB R36, R37, R36 ;
+        /*7080*/                   STG.E.U16 desc[UR4][R92.64], R30 ;
+        /*7090*/                   PRMT R0, R34, 0x7632, R0 ;
+        /*70a0*/                   STG.E.U16 desc[UR4][R94.64], R52 ;
+        /*70b0*/                   F2FP.BF16.F32.PACK_AB R112, R113, R112 ;
+        /*70c0*/                   STG.E.U16 desc[UR4][R106.64], R31 ;
+        /*70d0*/                   PRMT R3, R35, 0x7632, R3 ;
+        /*70e0*/                   STG.E.U16 desc[UR4][R108.64], R54 ;
+        /*70f0*/                   F2FP.BF16.F32.PACK_AB R115, R118, R115 ;
+        /*7100*/                   STG.E.U16 desc[UR4][R110.64], R32 ;
+        /*7110*/                   F2FP.BF16.F32.PACK_AB R119, R120, R119 ;
+        /*7120*/                   STG.E.U16 desc[UR4][R4.64], R2 ;
+        /*7130*/                   STG.E.U16 desc[UR4][R6.64], R34 ;
+        /*7140*/                   F2FP.BF16.F32.PACK_AB R121, R123, R121 ;
+        /*7150*/                   STG.E.U16 desc[UR4][R8.64], R0 ;
+        /*7160*/                   PRMT R5, R36, 0x7632, R5 ;
+        /*7170*/                   STG.E.U16 desc[UR4][R10.64], R35 ;
+        /*7180*/                   PRMT R2, R112, 0x7632, R2 ;
+        /*7190*/                   STG.E.U16 desc[UR4][R12.64], R3 ;
+        /*71a0*/                   F2FP.BF16.F32.PACK_AB R104, R104, R125 ;
+        /*71b0*/                   STG.E.U16 desc[UR4][R14.64], R36 ;
+        /*71c0*/                   PRMT R0, R119, 0x7632, R0 ;
+        /*71d0*/                   STG.E.U16 desc[UR4][R16.64], R5 ;
+        /*71e0*/                   PRMT R12, R115, 0x7632, R12 ;
+        /*71f0*/                   STG.E.U16 desc[UR4][R18.64], R112 ;
+        /*7200*/                   F2FP.BF16.F32.PACK_AB R38, R39, R38 ;
+        /*7210*/                   STG.E.U16 desc[UR4][R20.64], R2 ;
+        /*7220*/                   STG.E.U16 desc[UR4][R22.64], R115 ;
+        /*7230*/                   STG.E.U16 desc[UR4][R24.64], R12 ;
+        /*7240*/                   PRMT R21, R121, 0x7632, R21 ;
+        /*7250*/                   STG.E.U16 desc[UR4][R26.64], R119 ;
+        /*7260*/                   PRMT R23, R104, 0x7632, R23 ;
+        /*7270*/                   STG.E.U16 desc[UR4][R28.64], R0 ;
+        /*7280*/                   PRMT R25, R38, 0x7632, R25 ;
+        /*7290*/                   STG.E.U16 desc[UR4][R40.64], R121 ;
+        /*72a0*/                   STG.E.U16 desc[UR4][R42.64], R21 ;
+        /*72b0*/                   STG.E.U16 desc[UR4][R44.64], R104 ;
+        /*72c0*/                   STG.E.U16 desc[UR4][R46.64], R23 ;
+        /*72d0*/                   STG.E.U16 desc[UR4][R48.64], R38 ;
+        /*72e0*/                   STG.E.U16 desc[UR4][R50.64], R25 ;
+.L_x_77:
+        /*72f0*/                   EXIT ;
+.L_x_0:
+        /*7300*/                   BRA `(.L_x_0);
+        /*7310*/                   NOP;
+        /*7320*/                   NOP;
+        /*7330*/                   NOP;
+        /*7340*/                   NOP;
+        /*7350*/                   NOP;
+        /*7360*/                   NOP;
+        /*7370*/                   NOP;
+        /*7380*/                   NOP;
+        /*7390*/                   NOP;
+        /*73a0*/                   NOP;
+        /*73b0*/                   NOP;
+        /*73c0*/                   NOP;
+        /*73d0*/                   NOP;
+        /*73e0*/                   NOP;
+        /*73f0*/                   NOP;
+.L_x_78:
+
+
+//--------------------- .nv.shared.reserved.0     --------------------------
+	.section	.nv.shared.reserved.0,"aw",@nobits
+	.weak		__nv_reservedSMEM_offset_0_alias
+	.size		__nv_reservedSMEM_offset_0_alias, 0, 64
+	.other		__nv_reservedSMEM_offset_0_alias,@"STO_CUDA_RESERVED_SHARED STV_DEFAULT"
+__nv_reservedSMEM_offset_0_alias:
+	.zero		0
+	.zero		64
+
+
+//--------------------- .nv.constant0.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe --------------------------
+	.section	.nv.constant0.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe,"a",@progbits
+	.sectionflags	@""
+	.align	4
+.nv.constant0.mojo_r12_spatial_r12_kernel6A6A6A6AcB6A6A_9ac0233d7b189cfe:
+	.zero		920
+
+
+//--------------------- SYMBOLS --------------------------
+
+	.type		.nv.reservedSmem.offset0,@object
+	.size		.nv.reservedSmem.offset0,0x4
